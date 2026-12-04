@@ -1,8 +1,8 @@
 # Les Annales
 
-Les **Annales** sont les textes d'univers officiels de Trench Crusade, publiés en français sur [trenchcrusade.fr](https://www.trenchcrusade.fr/lore#annales). Elles appartiennent à leurs auteurs : on ne les recopie pas ici.
+Les **Annales** sont les textes d'univers officiels de Trench Crusade, publiés en français sur [trenchcrusade.fr](https://www.trenchcrusade.fr/lore#annales). Elles appartiennent à leurs auteurs, donc on ne les recopie pas ici.
 
-Cette page sert de **guide de lecture**. Pour chaque annale, une phrase dit de quoi elle parle, puis on indique ce qu'elle apporte à une partie du Bréviaire. Cliquez sur le titre pour lire l'annale complète.
+Cette page est un **guide de lecture**. Une phrase pour dire de quoi parle chaque annale, puis ce qu'on peut en tirer à la table. Le titre mène au texte complet.
 
 ---
 
@@ -16,7 +16,7 @@ Les grandes dates, de 1099 à 1914.
 ### [L'arsenal de la Grande Guerre](https://www.trenchcrusade.fr/lore/1011/larsenal-de-la-grande-guerre)
 Les armes des deux camps, entre fusils modernes et équipement d'un autre âge.
 
-**Au Bréviaire :** une bonne source d'ambiance pour décrire les armes du [chapitre IV](#combat).
+**Au Bréviaire :** de quoi donner de la chair aux armes du [chapitre IV](#combat).
 
 ### [La Bouche de l'Enfer au Nord](https://www.trenchcrusade.fr/lore/1018/la-bouche-de-lenfer-au-nord)
 Une porte de l'Enfer qui s'ouvre par intervalles dans la péninsule de Kola, et le front du Grand Nord qui la contient.
@@ -26,12 +26,12 @@ Une porte de l'Enfer qui s'ouvre par intervalles dans la péninsule de Kola, et 
 ### [La Sainte Dépecée](https://www.trenchcrusade.fr/lore/1012/la-sainte-depecee)
 Une sainte masquée et immortelle, vénérée par les Nonnes Stigmatisées, qui se montre aux soldats au bout du désespoir.
 
-**Au Bréviaire :** une apparition parfaite pour un Miracle (1 naturel) ou une rencontre au bord de la mort.
+**Au Bréviaire :** ce qu'on voit parfois en tirant un Miracle (1 naturel), ou juste avant le troisième jet de Mort.
 
 ### [Domus Demetrius](https://www.trenchcrusade.fr/lore/1019/domus-demetrius)
 Un immense monastère-usine dans les montagnes de l'Amanus, où des moines purifient les corps des soldats pour que l'Enfer ne les prenne pas. Il est débordé, et quelque chose ronge les morts sous ses catacombes.
 
-**Au Bréviaire :** un lieu de mission tout trouvé, et une destination pour les corps du **Mur des noms** (chapitre VI).
+**Au Bréviaire :** un lieu de mission tout trouvé. C'est peut-être là que finissent les corps du **Mur des noms** (chapitre VI).
 
 ---
 
@@ -54,21 +54,21 @@ Des foules de croyants sans entraînement qui marchent au front pour expier leur
 ### [La Procession de l'Affliction Sacrée](https://www.trenchcrusade.fr/lore/1023/la-procession-de-laffliction-sacree)
 Une confrérie de pèlerins lépreux qui traverse le no man's land pour punir les hérétiques. Elle remonte au prophète Solon et aux guerres cadavériques.
 
-**Au Bréviaire :** des alliés inquiétants pour une escouade de Fidèles, ou une Origine à imaginer pour un pèlerin.
+**Au Bréviaire :** des alliés dont une escouade de Fidèles se passerait bien. Un joueur pèlerin peut aussi en venir.
 
 ---
 
 ## Livre V : Le sultanat du Mur de Fer
 
 ### [Le sultanat du Mur de Fer](https://www.trenchcrusade.fr/lore/1006/le-sultanat-du-mur-de-fer)
-L'héritier du Grand Sultanat, qui tient le rempart contre l'Enfer depuis huit siècles.
+L'héritier du Grand Sultanat, qui garde le rempart depuis le début.
 
 **Au Bréviaire :** l'Origine **Sultanat du Mur de Fer** ([chapitre VIII des Fidèles](#fideles-creation)).
 
 ### [Le Grand Mur de Fer](https://www.trenchcrusade.fr/lore/1013/le-grand-mur-de-fer)
-La fortification elle-même : son histoire, ses dimensions, ce qu'elle retient.
+La fortification elle-même, et ce qu'elle retient depuis huit cents ans.
 
-**Au Bréviaire :** un décor de campagne entier, et l'endroit où servent la plupart des personnages du Sultanat.
+**Au Bréviaire :** une campagne entière tient sur ce mur. La plupart des personnages du Sultanat y ont servi.
 
 ### [Alamut, le nid d'aigle](https://www.trenchcrusade.fr/lore/1014/alamut-le-nid-daigle)
 Une forteresse de montagne liée au Sultanat.
@@ -130,6 +130,6 @@ Le service de santé des armées prussiennes.
 
 ## Récapitulatif
 
-- **Les annales officielles** se lisent sur [trenchcrusade.fr](https://www.trenchcrusade.fr/lore#annales). On ne les recopie pas.
+- **Les annales officielles** se lisent sur [trenchcrusade.fr](https://www.trenchcrusade.fr/lore#annales).
 - **Chaque Origine du Bréviaire** a son annale : Nouvelle-Antioche, Pèlerins, Sultanat et Prusse chez les Fidèles ; Légions, Graal noir et Serpent chez les Damnés.
 - **Les autres annales** donnent des lieux de mission : Domus Demetrius, Alamut, Éqron, la Bouche de l'Enfer au Nord.

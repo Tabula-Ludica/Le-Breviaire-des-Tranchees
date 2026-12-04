@@ -1,6 +1,6 @@
 # La Chronologie
 
-Huit siècles de guerre, en quelques dates. Ce résumé reprend les grandes étapes de la chronologie officielle avec nos propres mots. La version complète se lit dans les annales officielles : [Brève et incomplète chronologie de Trench Crusade](https://www.trenchcrusade.fr/lore/1010/breve-et-incomplete-chronologie-de-trench-crusade).
+Huit siècles de guerre, en quelques dates. On reprend ici les grandes étapes de la chronologie officielle avec nos mots. Pour la version complète, il faut aller lire l'annale : [Brève et incomplète chronologie de Trench Crusade](https://www.trenchcrusade.fr/lore/1010/breve-et-incomplete-chronologie-de-trench-crusade).
 
 ---
 
@@ -22,9 +22,9 @@ Huit siècles de guerre, en quelques dates. Ce résumé reprend les grandes éta
 
 ## Pour la table
 
-- **Les personnages vivent en 1914.** Tout ce qui précède, ils l'ont appris au catéchisme, à la caserne ou dans les sermons, souvent de travers.
-- **1894 est encore dans toutes les mémoires.** Un vétéran de 40 ans se souvient du jour où l'on a appris la mort du pape et de l'empereur.
-- **Une date peut servir d'accroche.** Une relique sortie des ruines d'Antioche, un descendant d'un marin de 1805, un régiment qui a fui Rijeka : chaque date peut donner un Passé (chapitre VIII) ou une mission.
+- **Les personnages vivent en 1914.** Tout ce qui précède, ils l'ont appris au catéchisme ou à la caserne. Souvent de travers.
+- **1894 est encore dans toutes les mémoires.** Un vétéran de 40 ans se rappelle où il était le jour où la nouvelle est tombée.
+- **Une date peut servir d'accroche.** Un régiment qui a fui Rijeka et ne s'en est jamais remis, une relique sortie des ruines d'Antioche : de quoi trouver un Passé (chapitre VIII) ou une mission.
 
 ---
 
