@@ -44,15 +44,17 @@
 <script src="assets/marked.umd.js?v=4"></script>
 <script>
   /* =====================================================================
-     LE SITE EN TROIS PARTIES
+     LE SITE EN QUATRE PARTIES
      - partie "commun" : les règles valables pour les deux camps ;
-     - partie "fideles" et partie "damnes" : seule celle du camp choisi s'affiche.
+     - partie "fideles" et partie "damnes" : seule celle du camp choisi s'affiche ;
+     - partie "lore" : l'univers, la chronologie et les annales, pour les deux camps.
      Ajouter un chapitre = ajouter une ligne ici.
      ===================================================================== */
   const PARTIES = {
     commun:  { titre: "Règles communes" },
     fideles: { titre: "✝ Les Fidèles" },
     damnes:  { titre: "⛧ Les Damnés" },
+    lore:    { titre: "📜 Le Lore" },
   };
   const CHAPITRES = [
     { partie: "commun",  num: "I",   id: "noyau",             titre: "Le Noyau",             fichier: "regles/commun/01-noyau.md" },
@@ -62,7 +64,6 @@
     { partie: "commun",  num: "V",   id: "progression",       titre: "La Progression",       fichier: "regles/commun/05-progression.md", statut: "prototype" },
     { partie: "commun",  num: "VI",  id: "arriere",           titre: "L'Arrière",            fichier: "regles/commun/06-arriere.md", statut: "prototype" },
     { partie: "commun",  num: "VII", id: "bestiaire",         titre: "Le Bestiaire",         fichier: "regles/commun/07-bestiaire.md", statut: "prototype" },
-    { partie: "commun",  num: "✠",   id: "univers",           titre: "L'Univers",            fichier: "regles/commun/univers.md", statut: "preparation" },
 
     { partie: "fideles", num: "VIII", id: "fideles-creation", titre: "La Création d'un Fidèle", fichier: "regles/fideles/08-creation.md" },
     { partie: "fideles", num: "IX",  id: "fideles-chute",     titre: "La Corruption",        fichier: "regles/fideles/09-corruption.md", statut: "prototype" },
@@ -73,6 +74,10 @@
     { partie: "damnes",  num: "IX",  id: "damnes-chute",      titre: "La Faveur",            fichier: "regles/damnes/09-faveur.md", statut: "prototype" },
     { partie: "damnes",  num: "X",   id: "damnes-rites",      titre: "Les Rites noirs",      fichier: "regles/damnes/10-rites-noirs.md", statut: "prototype" },
     { partie: "damnes",  num: "⛧",   id: "damnes-monde",      titre: "Le Monde des Damnés",  fichier: "regles/damnes/monde.md", statut: "preparation" },
+
+    { partie: "lore",    num: "✠",   id: "univers",           titre: "L'Univers",            fichier: "regles/lore/univers.md", statut: "preparation" },
+    { partie: "lore",    num: "⌛",   id: "chronologie",       titre: "La Chronologie",       fichier: "regles/lore/chronologie.md" },
+    { partie: "lore",    num: "📖",  id: "annales",           titre: "Les Annales",          fichier: "regles/lore/annales.md" },
   ];
 
   // anciens liens (avant la séparation en parties) → nouveaux
@@ -191,7 +196,7 @@
   }
 
   function chapitresVisibles() {
-    return CHAPITRES.filter(c => c.fichier && (c.partie === "commun" || c.partie === camp));
+    return CHAPITRES.filter(c => c.fichier && (c.partie === "commun" || c.partie === "lore" || c.partie === camp));
   }
 
   function dessinerSommaire(actif, sections) {
@@ -238,7 +243,7 @@
     if (!chap) {
       // page de l'autre camp ouverte par un lien : on bascule de camp
       const autre = CHAPITRES.find(c => c.id === idChap);
-      if (autre && autre.partie !== "commun") {
+      if (autre && autre.partie !== "commun" && autre.partie !== "lore") {
         camp = autre.partie;
         try { localStorage.setItem(CLE_CAMP, camp); } catch (e) {}
         dessinerCamp();

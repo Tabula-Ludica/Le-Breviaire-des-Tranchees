@@ -17,7 +17,6 @@ Le site est en trois parties. En haut de la page, on choisit son camp : les règ
 5. [La Progression](regles/commun/05-progression.md) *(prototype)*
 6. [L'Arrière](regles/commun/06-arriere.md) *(prototype)*
 7. [Le Bestiaire](regles/commun/07-bestiaire.md) *(prototype)*
-- [L'Univers](regles/commun/univers.md) *(en préparation)*
 
 ### ✝ Les Fidèles
 
@@ -32,6 +31,12 @@ Le site est en trois parties. En haut de la page, on choisit son camp : les règ
 9. [La Faveur](regles/damnes/09-faveur.md) *(prototype)*
 10. [Les Rites noirs](regles/damnes/10-rites-noirs.md) *(prototype)*
 - [Le Monde des Damnés](regles/damnes/monde.md) *(en préparation)*
+
+### 📜 Le Lore
+
+- [L'Univers](regles/lore/univers.md) *(en préparation)*
+- [La Chronologie](regles/lore/chronologie.md)
+- [Les Annales](regles/lore/annales.md) : guide de lecture des annales officielles
 
 ### Écrire un texte commun aux deux camps
 

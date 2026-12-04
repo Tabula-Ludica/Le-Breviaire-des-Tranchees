@@ -14,7 +14,7 @@ Jérusalem est détruite dans le cataclysme. En quelques années, les hérétiqu
 
 Depuis, la guerre n'a jamais cessé. Les royaumes chrétiens, le Sultanat et tous ceux qui refusent l'Enfer tiennent un front qui recule, avance, s'enterre. Des générations entières y sont nées et y sont mortes.
 
-> *À développer : grandes dates de la chronologie, chute et reprise de places fortes, croisades successives.*
+Les grandes dates sont dans [La Chronologie](#chronologie), et les textes officiels dans [Les Annales](#annales).
 
 ## 3. 1914 : la Grande Guerre
 
