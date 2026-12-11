@@ -204,6 +204,10 @@
   .page td { padding: .45rem .8rem; border-bottom: 1px solid rgba(90,60,20,.25); vertical-align: top; }
   .page tbody tr:nth-child(even) td { background: rgba(120,90,40,.08); }
 
+  .page details { margin: -.6rem 0 1.6rem; border-left: 3px solid var(--sang); padding: .2rem .9rem; background: rgba(120,90,40,.05); }
+  .page summary { cursor: pointer; font-family: "Cormorant SC", serif; font-weight: 700; color: var(--sang); letter-spacing: .04em; }
+  .page details[open] summary { margin-bottom: .4rem; }
+
   .page code {
     font-family: "EB Garamond", serif; font-weight: 600;
     background: rgba(138,26,18,.08); padding: 0 .3rem;
