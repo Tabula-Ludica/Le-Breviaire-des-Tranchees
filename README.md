@@ -16,7 +16,7 @@ Le site est en trois parties. En haut de la page, on choisit son camp : les règ
 4. [Le Combat](regles/commun/04-combat.md) *(prototype)*
 5. [La Progression](regles/commun/05-progression.md) *(prototype)*
 6. [L'Arrière](regles/commun/06-arriere.md) *(prototype)*
-7. [Le Bestiaire](regles/commun/07-bestiaire.md) *(prototype)*
+7. [Le Bestiaire](regles/commun/07-bestiaire.md)
 
 ### ✝ Les Fidèles
 
