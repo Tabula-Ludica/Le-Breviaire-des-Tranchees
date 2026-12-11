@@ -500,3 +500,147 @@ body.sans-defilement { overflow: hidden; }
   .vue-texte { max-height: none; overflow: visible; }
   .vue-nav { position: fixed; top: auto; bottom: 1rem; transform: none; height: 3rem; }
 }
+
+/* =====================================================================
+   BESTIAIRE : liste en bandeaux et fiche en fenêtre
+   ===================================================================== */
+.bestiaire { --accent: #c8402f; --accent-texte: #fff4e6; margin: 1rem 0 2rem; }
+.bestiaire.camp-fideles { --accent: #d9b25b; --accent-texte: #1b140c; }
+.bestiaire h3 { margin-top: 1.8rem; }
+.bandeaux { list-style: none; padding: 0 !important; margin: .6rem 0 1.4rem; display: grid; gap: .55rem; }
+.bandeaux li { margin: 0; }
+.bandeaux li::marker { content: none; }
+.bandeau {
+  position: relative; display: flex; align-items: center; gap: 1rem; width: 100%;
+  min-height: 92px; padding: .7rem 1.1rem; border: 0; border-radius: 14px; overflow: hidden;
+  background: #17130f; color: #f3e8cf; text-align: left; cursor: pointer; font: inherit;
+  box-shadow: 0 2px 8px rgba(0,0,0,.25); transition: transform .15s, box-shadow .15s;
+}
+.bandeau:hover, .bandeau:focus-visible { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.35), 0 0 0 2px var(--accent); outline: none; }
+.bandeau-image {
+  position: absolute; inset: 0; background-size: cover; background-position: center 30%;
+  transition: transform .4s;
+}
+.bandeau:hover .bandeau-image { transform: scale(1.04); }
+.bandeau::before {
+  content: ""; position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(90deg, rgba(14,11,8,.96) 0%, rgba(14,11,8,.85) 40%, rgba(14,11,8,.35) 75%, rgba(14,11,8,.7) 100%);
+}
+.bandeau::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--accent); z-index: 2; }
+.sans-image { background: radial-gradient(circle at 75% 50%, color-mix(in srgb, var(--accent) 35%, #241c15) 0%, #17130f 60%); }
+.bandeau-image .embleme, .vignette-image .embleme { display: none; }
+.sans-image .embleme {
+  display: block; position: absolute; right: 40%; top: 50%; transform: translateY(-50%);
+  font-size: 4.2rem; color: var(--accent); opacity: .25;
+}
+.bandeau-texte, .bandeau-stats { position: relative; z-index: 2; }
+.bandeau-texte { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.bandeau-role { font-family: "Cormorant SC", serif; font-size: .85rem; letter-spacing: .12em; color: var(--accent); }
+.bandeau-nom { font-family: "Oswald", sans-serif; font-weight: 700; font-size: 1.55rem; line-height: 1.1; text-transform: uppercase; letter-spacing: .02em; }
+.bandeau-traits { font-size: .9rem; opacity: .7; font-style: italic; }
+.bandeau-stats { display: flex; gap: .4rem; }
+.bandeau-stats span {
+  display: flex; flex-direction: column; align-items: center; min-width: 3.6rem; padding: .25rem .4rem;
+  background: rgba(255,255,255,.07); border-radius: 8px; font-size: .68rem; text-transform: uppercase; letter-spacing: .06em; opacity: .9;
+}
+.bandeau-stats span:first-child { background: var(--accent); color: var(--accent-texte); }
+.bandeau-stats b { font-family: "Oswald", sans-serif; font-size: 1.25rem; font-weight: 700; letter-spacing: 0; text-transform: none; }
+@media (max-width: 700px) {
+  .bandeau { flex-wrap: wrap; }
+  .bandeau-stats { width: 100%; }
+  .bandeau-stats span { flex: 1; min-width: 0; }
+}
+
+/* ---------- la fenêtre ---------- */
+body.fiche-ouverte { overflow: hidden; }
+.fiche-ennemi {
+  --accent: #c8402f; --accent-texte: #fff4e6;
+  position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 2vh 2vw;
+  background: rgba(8,6,4,.78); backdrop-filter: blur(4px);
+}
+.fiche-ennemi[hidden] { display: none; }
+.fiche-ennemi.camp-fideles { --accent: #e3bd5f; --accent-texte: #1b140c; }
+.fiche-cadre {
+  position: relative; width: min(1120px, 100%); height: min(640px, 96vh); overflow: hidden;
+  border-radius: 44px; border: 7px solid #4b453c; background: #120e0b; color: #f6ecd6;
+  box-shadow: 0 30px 80px rgba(0,0,0,.6);
+  display: grid; grid-template-columns: 1fr minmax(300px, 40%); grid-template-rows: 1fr auto;
+  font-family: "EB Garamond", serif;
+  animation: fiche-entree .25s ease-out;
+}
+@keyframes fiche-entree { from { opacity: 0; transform: scale(.97); } }
+.fiche-fond { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.fiche-fond.sans-image::after {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -55%);
+  font-size: 22rem; line-height: 1; color: var(--accent); opacity: .12;
+}
+.camp-damnes .fiche-fond.sans-image::after { content: "⛧"; }
+.camp-fideles .fiche-fond.sans-image::after { content: "✝"; }
+.fiche-voile {
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(10,8,6,.85) 0%, rgba(10,8,6,.25) 45%, rgba(10,8,6,.3) 58%, rgba(10,8,6,.88) 100%),
+              linear-gradient(0deg, rgba(10,8,6,.7) 0%, transparent 35%);
+}
+.fiche-gauche, .fiche-droite, .fiche-suite, .fiche-fermer { position: relative; z-index: 2; }
+.fiche-gauche { grid-row: 1 / 3; align-self: center; padding: 3rem 1rem 3rem 4.5rem; }
+.fiche-surtitre { font-family: "Oswald", sans-serif; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; opacity: .85; margin-bottom: .6rem; }
+.fiche-nom {
+  margin: 0; font-family: "Oswald", sans-serif; font-weight: 700; text-transform: uppercase;
+  font-size: clamp(2.6rem, 6.4vw, 5.6rem); line-height: .95; color: #fbf1dc; border: 0; padding: 0;
+  text-shadow: 0 4px 24px rgba(0,0,0,.6);
+}
+.fiche-nom span { display: inline-block; }
+.fiche-nom span:last-child { color: var(--accent); }
+.fiche-role {
+  display: inline-block; margin-top: 1.2rem; padding: .2rem .8rem; background: var(--accent); color: var(--accent-texte);
+  font-family: "Oswald", sans-serif; font-weight: 500; font-size: .95rem; letter-spacing: .05em;
+}
+.fiche-source { margin-top: .8rem; font-size: .85rem; font-style: italic; opacity: .65; max-width: 26rem; }
+.fiche-droite { padding: 4.2rem 3rem 1rem 0; align-self: start; max-height: 100%; overflow-y: auto; }
+.fiche-accroche { margin: 0 0 .6rem; font-family: "Oswald", sans-serif; font-weight: 700; text-transform: uppercase; font-size: 1.05rem; letter-spacing: .06em; line-height: 1.3; }
+.fiche-valeurs { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; font-size: 1.02rem; margin-bottom: .7rem; }
+.fiche-valeurs i { opacity: .5; font-style: normal; }
+.fiche-valeurs .fort { background: var(--accent); color: var(--accent-texte); padding: 0 .35rem; font-weight: 700; }
+.fiche-tactique { margin: 0 0 1rem; font-size: 1.02rem; line-height: 1.4; }
+.fiche-onglets { display: flex; gap: .8rem; margin-bottom: .7rem; }
+.fiche-onglets button {
+  padding: .35rem 1.3rem; border: 2px solid #f6ecd6; background: transparent; color: #f6ecd6; cursor: pointer;
+  font-family: "Oswald", sans-serif; font-size: .95rem; letter-spacing: .04em;
+}
+.fiche-onglets button.actif { background: var(--accent); border-color: var(--accent); color: var(--accent-texte); }
+.fiche-panneau { display: grid; gap: .45rem; }
+.fiche-panneau[hidden] { display: none; }
+.fiche-panneau .arme, .fiche-panneau .trait { background: rgba(10,8,6,.55); border-radius: 8px; padding: .45rem .7rem; font-size: .98rem; line-height: 1.3; }
+.fiche-panneau .arme em { font-style: normal; color: var(--accent); font-weight: 700; }
+.fiche-panneau .arme small { display: block; opacity: .75; font-size: .88rem; }
+.fiche-panneau .trait b { color: var(--accent); }
+.fiche-suite {
+  grid-column: 2; grid-row: 2; margin: 0 0 0 -1rem; padding: .9rem 2.4rem 1.4rem 1.4rem;
+  background: rgba(20,16,12,.82); border-top-left-radius: 28px; border: 1px solid rgba(255,255,255,.06);
+}
+.fiche-suite-titre { font-family: "Oswald", sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; margin-bottom: .6rem; }
+.fiche-vignettes { display: flex; gap: .7rem; overflow-x: auto; padding-bottom: .3rem; }
+.vignette {
+  font-family: "EB Garamond", serif;
+  flex: 0 0 auto; width: 128px; padding: 0; border: 3px solid #5a5247; border-radius: 16px; overflow: hidden;
+  background: #17130f; cursor: pointer; position: relative; color: #f6ecd6; transition: border-color .15s;
+}
+.vignette:hover, .vignette:focus-visible { border-color: var(--accent); outline: none; }
+.vignette-image { display: block; height: 68px; background-size: cover; background-position: center; position: relative; }
+.vignette-image .embleme { font-size: 2rem; right: 50%; transform: translate(50%, -50%); opacity: .35; }
+.vignette-nom { display: block; padding: .25rem .4rem; font-size: .78rem; line-height: 1.15; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fiche-fermer {
+  position: absolute; z-index: 3; right: 1.4rem; top: 1.4rem; width: 2.3rem; height: 2.3rem; border-radius: 50%;
+  border: 0; background: #f6ecd6; color: #120e0b; font-size: 1.1rem; font-weight: 700; cursor: pointer;
+}
+.fiche-fermer:hover, .fiche-fermer:focus-visible { background: var(--accent); color: var(--accent-texte); outline: none; }
+@media (max-width: 860px) {
+  .fiche-ennemi { padding: 0; }
+  .fiche-cadre { height: 100%; border-radius: 0; border: 0; grid-template-columns: 1fr; grid-template-rows: auto auto auto; overflow-y: auto; display: block; }
+  .fiche-fond, .fiche-voile { position: fixed; }
+  .fiche-voile { background: rgba(10,8,6,.72); }
+  .fiche-gauche { padding: 4rem 1.4rem 1rem; }
+  .fiche-droite { padding: 0 1.4rem 1rem; max-height: none; overflow: visible; }
+  .fiche-suite { margin: 0; border-radius: 0; padding: 1rem 1.4rem 2rem; }
+  .fiche-fermer { position: fixed; }
+}

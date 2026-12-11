@@ -51,3 +51,9 @@ Texte en Markdown, visible seulement chez les Damnés.
 ```
 
 > Projet fan-made, non affilié à Factory Fortress Inc. Trench Crusade et son univers appartiennent à leurs auteurs.
+
+### Le Bestiaire
+
+Les fiches des ennemis sont dans `assets/bestiaire/bestiaire.json`, une entrée par ennemi. Le chapitre VII les affiche en liste ; un clic ouvre la fiche complète, et `#bestiaire/<id>` ouvre directement une fiche.
+
+Pour ajouter une image, déposer `assets/bestiaire/<id>.webp` (ou `.jpg`, `.png`) : `<id>` est le champ `id` de l'ennemi, par exemple `chien-de-l-enfer`. On peut aussi remplir le champ `image` avec un autre chemin. Format conseillé : paysage, environ 1600 × 900, sujet plutôt à droite. Sans image, un fond par défaut s'affiche.

@@ -1,0 +1,3093 @@
+{
+ "traits": {
+  "Effroi": "La première fois qu'on la voit : test d'usure de Nerfs.",
+  "Démon": "Insensible à la peur. Cible impie : armes Sacrées ×2.",
+  "Impie": "Cible impie sans être un démon (Don, Possédé, hérétique marqué).",
+  "Sacré": "Ses attaques sont Sacrées : dégâts doublés contre les cibles impies.",
+  "Fanatique": "Ignore les tests de Nerfs ; ne recule jamais.",
+  "Insensible": "Ne subit pas de Blessure grave ; tombe simplement à 0.",
+  "Meute": "Favorisé contre une cible déjà au contact d'un allié.",
+  "Chef": "Alliés à 9 m ou moins favorisés à leur premier jet du combat.",
+  "Lunette": "En visant, ignore le malus de portée longue.",
+  "Lourd": "Armure lourde : déplacement 6 m, ne peut pas plonger.",
+  "Grand": "Occupe 3 × 3 cases ; ne peut pas se mettre à couvert.",
+  "Rapide": "Déplacement de 15 m."
+ },
+ "ennemis": [
+  {
+   "id": "heretique-de-tranchee",
+   "camp": "damnes",
+   "faction": "Légions hérétiques",
+   "nom": "Hérétique de tranchée",
+   "role": "Chair à canon",
+   "menace": 10,
+   "blessures": 8,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Fusil",
+     "degats": "d8",
+     "portee": "50 / 200 m",
+     "particularites": "Baïonnette"
+    },
+    {
+     "nom": "Baïonnette",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Le soldat de base des Légions : discipline de fer, mutations cachées sous le casque.",
+   "tactique": "Tient la tranchée en groupe et tire à couvert. Charge quand l'escouade est clouée.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "grenadier-des-legions",
+   "camp": "damnes",
+   "faction": "Légions hérétiques",
+   "nom": "Grenadier des Légions",
+   "role": "Chair à canon",
+   "menace": 10,
+   "blessures": 8,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Carabine",
+     "degats": "d8",
+     "portee": "30 / 100 m",
+     "particularites": ""
+    },
+    {
+     "nom": "Grenade ×3",
+     "degats": "d10",
+     "portee": "20 m, rayon 3 m",
+     "particularites": "Zone ; raté : dévie de d6 × 1,5 m"
+    }
+   ],
+   "description": "Nettoyeur de boyaux, la musette pleine de grenades à manche.",
+   "tactique": "Lance ses grenades sur les groupes serrés, puis reste en retrait à la carabine.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "miserable",
+   "camp": "damnes",
+   "faction": "Légions hérétiques",
+   "nom": "Misérable",
+   "role": "Chair à canon",
+   "menace": 9,
+   "blessures": 6,
+   "protection": 0,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Gourdin de tranchée",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Esclave marqué au fer, drogué et poussé en première ligne par les Légions, les pillards ou la Cour.",
+   "tactique": "Bouclier de chair. Quand un Misérable tombe, l'hérétique le plus proche est favorisé à son prochain jet.",
+   "source": "Heretic Legions, Naval Raiders, Court · Wretched",
+   "image": ""
+  },
+  {
+   "id": "mitrailleur-heretique",
+   "camp": "damnes",
+   "faction": "Légions hérétiques",
+   "nom": "Mitrailleur hérétique",
+   "role": "Soldat aguerri",
+   "menace": 11,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Mitrailleuse légère",
+     "degats": "d10",
+     "portee": "50 / 200 m",
+     "particularites": "Rafale ; Lourde"
+    },
+    {
+     "nom": "Couteau de tranchée",
+     "degats": "d4",
+     "portee": "Corps à corps",
+     "particularites": "Discret"
+    }
+   ],
+   "description": "Servant de mitrailleuse, sanglé à son arme par un serment qu'il ne comprend plus.",
+   "tactique": "Pose le trépied au premier tour, puis rafale ou suppression. Le neutraliser ouvre le terrain.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "tireur-d-elite-heretique",
+   "camp": "damnes",
+   "faction": "Légions hérétiques",
+   "nom": "Tireur d'élite hérétique",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Lunette"
+   ],
+   "armes": [
+    {
+     "nom": "Fusil à lunette",
+     "degats": "d10",
+     "portee": "100 / 400 m",
+     "particularites": "Lunette"
+    },
+    {
+     "nom": "Couteau de tranchée",
+     "degats": "d4",
+     "portee": "Corps à corps",
+     "particularites": "Discret"
+    }
+   ],
+   "description": "Embusqué dans un cratère ou un arbre mort, il compte les officiers.",
+   "tactique": "Vise un tour, tire le suivant. Cible les Officiers, les prêtres et quiconque porte un fanion.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "sous-officier-heretique",
+   "camp": "damnes",
+   "faction": "Légions hérétiques",
+   "nom": "Sous-officier hérétique",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 11,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Chef",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Pistolet",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Utilisable au contact"
+    },
+    {
+     "nom": "Sabre",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Un sergent de légion qui a reçu un Don pour sa cruauté.",
+   "tactique": "Reste à 9 m de ses hommes pour les favoriser. Tomber sur lui en premier désorganise la troupe.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "lance-flammes-heretique",
+   "camp": "damnes",
+   "faction": "Légions hérétiques",
+   "nom": "Lance-flammes hérétique",
+   "role": "Soldat aguerri",
+   "menace": 11,
+   "blessures": 11,
+   "protection": 2,
+   "deplacement": 6,
+   "traits": [
+    "Lourd"
+   ],
+   "armes": [
+    {
+     "nom": "Lance-flammes",
+     "degats": "d8",
+     "portee": "10 m, rayon 2 m",
+     "particularites": "Zone ; Enflammé (d4 par tour)"
+    },
+    {
+     "nom": "Crosse",
+     "degats": "d4",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Réservoirs sur le dos, masque de cuir cousu au visage. Il nettoie les abris.",
+   "tactique": "Avance derrière les autres et vide les abris. Un tir chanceux sur les réservoirs est à l'appréciation du MJ.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "champion-heretique",
+   "camp": "damnes",
+   "faction": "Légions hérétiques",
+   "nom": "Champion hérétique",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 14,
+   "protection": 3,
+   "deplacement": 6,
+   "traits": [
+    "Lourd",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Masse cloutée",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    },
+    {
+     "nom": "Pistolet",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Utilisable au contact"
+    }
+   ],
+   "description": "Vétéran couvert de plaques et de Dons, il mène les assauts de tranchée.",
+   "tactique": "Va droit au contact du plus fort. Brutal entame les cuirasses : protégez les porteurs de plaques.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "pretre-heretique",
+   "camp": "damnes",
+   "faction": "Légions hérétiques",
+   "nom": "Prêtre hérétique",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 14,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Chef",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Bâton blasphématoire",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Impie : la cible blessée fait un test d'usure de Nerfs"
+    },
+    {
+     "nom": "Pistolet",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Utilisable au contact"
+    }
+   ],
+   "description": "Il porte la parole des archidiables jusque dans les tranchées, et tire les ficelles de ceux qui l'entourent.",
+   "tactique": "Marionnettiste : une fois par combat, jet sous sa Menace pour déplacer de 3 m une figurine à 18 m ou moins, amie ou ennemie.",
+   "source": "Heretic Legions · Heretic Priest",
+   "image": ""
+  },
+  {
+   "id": "commando-de-la-mort",
+   "camp": "damnes",
+   "faction": "Légions hérétiques",
+   "nom": "Commando de la mort",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 13,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Griffes du Tartare",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    },
+    {
+     "nom": "Pistolet silencieux",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Discret"
+    }
+   ],
+   "description": "Égorgeur des lignes arrière, qui connaît chaque boyau mieux que ceux qui le tiennent.",
+   "tactique": "Se place caché avant le combat, à 15 m de l'ennemi. Collé à un muret ou à un abri, il est invisible à plus de 15 m.",
+   "source": "Heretic Legions · Death Commando",
+   "image": ""
+  },
+  {
+   "id": "choriste",
+   "camp": "damnes",
+   "faction": "Légions hérétiques",
+   "nom": "Choriste",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 13,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Effroi",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Lame sacrificielle",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    }
+   ],
+   "description": "Bouche cousue sur un chant qui ne s'arrête jamais, il entonne les hymnes de l'Enfer en pleine bataille.",
+   "tactique": "Hymne impie : les ennemis à 12 m ou moins sont défavorisés à tous leurs jets. Priorité absolue pour les tireurs.",
+   "source": "Heretic Legions · Chorister",
+   "image": ""
+  },
+  {
+   "id": "oint-de-la-gehenne",
+   "camp": "damnes",
+   "faction": "Légions hérétiques",
+   "nom": "Oint de la Géhenne",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 15,
+   "protection": 3,
+   "deplacement": 6,
+   "traits": [
+    "Lourd",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Grand marteau",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Brutal ; Deux mains"
+    },
+    {
+     "nom": "Fusil",
+     "degats": "d8",
+     "portee": "50 / 200 m",
+     "particularites": ""
+    }
+   ],
+   "description": "Il a marché jusqu'au lac de feu et en est revenu, la chair brûlée pour toujours sous l'armure de Géhenne.",
+   "tactique": "Avance droit, lentement, et écrase. Ne vaut pas la peine qu'on lui tire dessus à petit calibre : le contourner.",
+   "source": "Heretic Legions · Anointed Heavy Infantry",
+   "image": ""
+  },
+  {
+   "id": "sorciere-d-artillerie",
+   "camp": "damnes",
+   "faction": "Légions hérétiques",
+   "nom": "Sorcière d'artillerie",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 13,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Bombes infernales",
+     "degats": "d10",
+     "portee": "60 m, rayon 3 m",
+     "particularites": "Zone ; tir sans ligne de vue"
+    },
+    {
+     "nom": "Griffes",
+     "degats": "d4",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Elle flotte à l'arrière des lignes et fait pleuvoir des bombes nées de sa propre chair.",
+   "tactique": "Reste hors de vue et bombarde les groupes à couvert. Il faut aller la chercher : elle est fragile au contact.",
+   "source": "Heretic Legions · Artillery Witch",
+   "image": ""
+  },
+  {
+   "id": "loup-de-guerre",
+   "camp": "damnes",
+   "faction": "Légions hérétiques",
+   "nom": "Loup de guerre",
+   "role": "Monstre",
+   "menace": 14,
+   "blessures": 28,
+   "protection": 4,
+   "deplacement": 15,
+   "traits": [
+    "Effroi",
+    "Rapide",
+    "Insensible"
+   ],
+   "armes": [
+    {
+     "nom": "Gueule-tronçonneuse",
+     "degats": "d12",
+     "portee": "Corps à corps",
+     "particularites": "Brutal ; ignore toute Protection"
+    },
+    {
+     "nom": "Griffes déchiqueteuses",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Bête de guerre forgée en Enfer : un molosse cuirassé dont la mâchoire est une tronçonneuse.",
+   "tactique": "Bondit par-dessus barbelés et cratères sans ralentir. Le terrain ne le gêne pas : seul le nombre le freine.",
+   "source": "Heretic Legions · War Wolf",
+   "image": ""
+  },
+  {
+   "id": "pillard-de-la-mer",
+   "camp": "damnes",
+   "faction": "Pillards navals hérétiques",
+   "nom": "Pillard de la mer",
+   "role": "Chair à canon",
+   "menace": 10,
+   "blessures": 7,
+   "protection": 0,
+   "deplacement": 9,
+   "traits": [
+    "Meute"
+   ],
+   "armes": [
+    {
+     "nom": "Coutelas",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": ""
+    },
+    {
+     "nom": "Pistolet",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Utilisable au contact"
+    }
+   ],
+   "description": "Raids venus des côtes : ils pillent les dépôts et les deux camps.",
+   "tactique": "Frappent vite à plusieurs et fuient avec le butin. Ne se battent pas jusqu'au bout.",
+   "source": "Heretic Naval Raiders · Heretic Raiders",
+   "image": ""
+  },
+  {
+   "id": "capitaine-heretique",
+   "camp": "damnes",
+   "faction": "Pillards navals hérétiques",
+   "nom": "Capitaine hérétique",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 14,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Chef",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Sabre d'abordage",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    },
+    {
+     "nom": "Paire de pistolets",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Utilisable au contact ; deux tirs"
+    }
+   ],
+   "description": "Maître absolu de son navire, il a vendu son âme à une tête du Serpent pour une dette qu'il ne paiera jamais.",
+   "tactique": "Mène l'abordage. Comme le Prêtre hérétique, il peut une fois par combat déplacer de 3 m une figurine à 18 m.",
+   "source": "Heretic Naval Raiders · Heretic Captain",
+   "image": ""
+  },
+  {
+   "id": "commando-abyssal",
+   "camp": "damnes",
+   "faction": "Pillards navals hérétiques",
+   "nom": "Commando abyssal",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 14,
+   "protection": 3,
+   "deplacement": 9,
+   "traits": [
+    "Impie",
+    "Effroi"
+   ],
+   "armes": [
+    {
+     "nom": "Griffes noyées",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    },
+    {
+     "nom": "Chaîne de tourment",
+     "degats": "d6",
+     "portee": "allonge 3 m",
+     "particularites": "Allonge ; la cible est tirée au contact"
+    }
+   ],
+   "description": "Il remonte des abysses enveloppé d'une brume glacée et frappe les ports endormis.",
+   "tactique": "Surgit de l'eau ou de la brume. Brume glacée : les tirs contre lui au-delà de 15 m sont défavorisés.",
+   "source": "Heretic Naval Raiders · Abyssal Commando",
+   "image": ""
+  },
+  {
+   "id": "choriste-noye",
+   "camp": "damnes",
+   "faction": "Pillards navals hérétiques",
+   "nom": "Choriste noyé",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 13,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Effroi",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Crochet d'abordage",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Noyé dans la cloche du Léviathan, il flotte au bout de ses chaînes et chante avec la voix des profondeurs.",
+   "tactique": "Les ennemis à 12 m ou moins sont défavorisés. Il ne tombe pas : il flotte, et ignore chutes et sauts.",
+   "source": "Heretic Naval Raiders · Drowned Chorister",
+   "image": ""
+  },
+  {
+   "id": "sorciere-des-mers",
+   "camp": "damnes",
+   "faction": "Pillards navals hérétiques",
+   "nom": "Sorcière des mers",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 13,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Mines infernales ×3",
+     "degats": "2d6",
+     "portee": "posée à 20 m, rayon 3 m",
+     "particularites": "Zone ; explose quand on entre dans la zone"
+    },
+    {
+     "nom": "Bombes infernales",
+     "degats": "d10",
+     "portee": "60 m, rayon 3 m",
+     "particularites": "Zone ; tir sans ligne de vue"
+    }
+   ],
+   "description": "Elle sème des mines vivantes dans les ports et les tranchées côtières.",
+   "tactique": "Pose des mines sur les passages obligés avant que les héros n'y arrivent. Elle lévite : terrain et eau ne la gênent pas.",
+   "source": "Heretic Naval Raiders · Sea Hag",
+   "image": ""
+  },
+  {
+   "id": "cultiste-du-graal-noir",
+   "camp": "damnes",
+   "faction": "Culte du Graal Noir",
+   "nom": "Cultiste du Graal Noir",
+   "role": "Chair à canon",
+   "menace": 9,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 6,
+   "traits": [
+    "Insensible",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Couteau rouillé",
+     "degats": "d4",
+     "portee": "Corps à corps",
+     "particularites": ""
+    },
+    {
+     "nom": "Vomissure",
+     "degats": "—",
+     "portee": "3 m",
+     "particularites": "Test d'usure de Nerfs"
+    }
+   ],
+   "description": "Porteur de la « communion » de tranchée, le corps déjà rongé.",
+   "tactique": "Avance lentement mais ne tombe pas : il faut le réduire à 0. Vomit sur les tireurs à 3 m.",
+   "source": "Cult of the Black Grail · Grail Thralls",
+   "image": ""
+  },
+  {
+   "id": "pestifere-gonfle",
+   "camp": "damnes",
+   "faction": "Culte du Graal Noir",
+   "nom": "Pestiféré gonflé",
+   "role": "Soldat aguerri",
+   "menace": 11,
+   "blessures": 12,
+   "protection": 1,
+   "deplacement": 6,
+   "traits": [
+    "Insensible",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Poings",
+     "degats": "d4",
+     "portee": "Corps à corps",
+     "particularites": ""
+    },
+    {
+     "nom": "Éclatement",
+     "degats": "d8",
+     "portee": "rayon 3 m",
+     "particularites": "À 0 Blessure : zone, test d'usure de Nerfs"
+    }
+   ],
+   "description": "Un corps enflé de miasmes, qu'on pousse vers les lignes ennemies.",
+   "tactique": "Cherche le groupe le plus serré. L'abattre à distance avant qu'il n'arrive au contact.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "heraut-de-belzebuth",
+   "camp": "damnes",
+   "faction": "Culte du Graal Noir",
+   "nom": "Héraut de Belzébuth",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 15,
+   "traits": [
+    "Rapide",
+    "Effroi",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Trompe infectée",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": "La cible blessée fait un test d'usure de Nerfs"
+    },
+    {
+     "nom": "Fusil",
+     "degats": "d8",
+     "portee": "50 / 200 m",
+     "particularites": ""
+    }
+   ],
+   "description": "Homme-mouche au bourdonnement assourdissant, qui vole au-dessus des tranchées.",
+   "tactique": "Vole : ignore les obstacles et frappe les tireurs isolés à l'arrière.",
+   "source": "Cult of the Black Grail · Heralds of Beelzebub",
+   "image": ""
+  },
+  {
+   "id": "chien-du-graal",
+   "camp": "damnes",
+   "faction": "Culte du Graal Noir",
+   "nom": "Chien du Graal",
+   "role": "Soldat aguerri",
+   "menace": 11,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 15,
+   "traits": [
+    "Rapide",
+    "Meute",
+    "Effroi"
+   ],
+   "armes": [
+    {
+     "nom": "Morsure purulente",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Molosse gonflé de pustules, qui répand la maladie là où il passe.",
+   "tactique": "Porteur de maladie : un ennemi qui commence son tour à son contact fait un test d'usure de Nerfs.",
+   "source": "Cult of the Black Grail · Grail Hounds",
+   "image": ""
+  },
+  {
+   "id": "porte-graal",
+   "camp": "damnes",
+   "faction": "Culte du Graal Noir",
+   "nom": "Porte-Graal",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 15,
+   "protection": 3,
+   "deplacement": 6,
+   "traits": [
+    "Insensible",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Encensoir pestilentiel",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    },
+    {
+     "nom": "Communion",
+     "degats": "d6",
+     "portee": "rayon 3 m",
+     "particularites": "Zone ; test d'usure de Nerfs"
+    }
+   ],
+   "description": "Prêtre du Culte, il porte une copie du Graal d'où suinte la maladie.",
+   "tactique": "Se tient au milieu des cultistes. La Communion vise les groupes : dispersez-vous.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "chevalier-de-la-peste",
+   "camp": "damnes",
+   "faction": "Culte du Graal Noir",
+   "nom": "Chevalier de la peste",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 14,
+   "protection": 3,
+   "deplacement": 6,
+   "traits": [
+    "Lourd",
+    "Effroi",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Épée à deux mains",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Deux mains"
+    },
+    {
+     "nom": "Bombe de gaz",
+     "degats": "d6",
+     "portee": "15 m, rayon 3 m",
+     "particularites": "Zone ; test d'usure de Nerfs"
+    }
+   ],
+   "description": "Le premier rang de la noblesse du Graal : un chevalier en armure rouillée, insensible aux gaz.",
+   "tactique": "Mène les cultistes dans le nuage de gaz qu'il vient de lancer. Ne craint pas ses propres miasmes.",
+   "source": "Cult of the Black Grail · Plague Knights",
+   "image": ""
+  },
+  {
+   "id": "garde-cadavre",
+   "camp": "damnes",
+   "faction": "Culte du Graal Noir",
+   "nom": "Garde-cadavre",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 14,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Effroi",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Hallebarde rouillée",
+     "degats": "d10",
+     "portee": "allonge 3 m",
+     "particularites": "Allonge ; Deux mains"
+    }
+   ],
+   "description": "Garde du corps des seigneurs du Graal, choisi parmi les plus robustes des fidèles.",
+   "tactique": "Garde du corps : prend à sa place une attaque visant un allié du Graal à 1,5 m. Tuer le garde d'abord.",
+   "source": "Cult of the Black Grail · Corpse Guards",
+   "image": ""
+  },
+  {
+   "id": "seigneur-des-tumeurs",
+   "camp": "damnes",
+   "faction": "Culte du Graal Noir",
+   "nom": "Seigneur des Tumeurs",
+   "role": "Monstre",
+   "menace": 15,
+   "blessures": 32,
+   "protection": 3,
+   "deplacement": 6,
+   "traits": [
+    "Insensible",
+    "Effroi",
+    "Impie",
+    "Grand"
+   ],
+   "armes": [
+    {
+     "nom": "Coups écrasants",
+     "degats": "d12",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    },
+    {
+     "nom": "Toucher de Belzébuth",
+     "degats": "—",
+     "portee": "Corps à corps",
+     "particularites": "Toute cible qu'il blesse fait un test d'usure de Nerfs"
+    }
+   ],
+   "description": "Une montagne de chair malade, chef de guerre de l'Ordre de la Mouche.",
+   "tactique": "Va au contact et y reste. Chaque blessure qu'il inflige ronge aussi l'esprit : rester à distance.",
+   "source": "Cult of the Black Grail · Lord of Tumours",
+   "image": ""
+  },
+  {
+   "id": "amalgame",
+   "camp": "damnes",
+   "faction": "Culte du Graal Noir",
+   "nom": "Amalgame",
+   "role": "Monstre",
+   "menace": 14,
+   "blessures": 35,
+   "protection": 3,
+   "deplacement": 6,
+   "traits": [
+    "Grand",
+    "Insensible",
+    "Effroi"
+   ],
+   "armes": [
+    {
+     "nom": "Arsenal glouton",
+     "degats": "d12",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    },
+    {
+     "nom": "Bile",
+     "degats": "d8",
+     "portee": "10 m, rayon 2 m",
+     "particularites": "Zone"
+    }
+   ],
+   "description": "Des dizaines de corps fondus en une seule masse, qui rampe et avale.",
+   "tactique": "Absorbe : chaque fois qu'une figurine meurt à son contact, il regagne d6 Blessures.",
+   "source": "Cult of the Black Grail · Amalgam",
+   "image": ""
+  },
+  {
+   "id": "affame",
+   "camp": "damnes",
+   "faction": "La Grande Faim",
+   "nom": "Affamé",
+   "role": "Chair à canon",
+   "menace": 9,
+   "blessures": 8,
+   "protection": 0,
+   "deplacement": 6,
+   "traits": [
+    "Meute",
+    "Insensible"
+   ],
+   "armes": [
+    {
+     "nom": "Mâchoires",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": "Sur un 20 : dégâts doublés"
+    }
+   ],
+   "description": "Squelettique et gonflé à la fois, la bouche fendue jusqu'aux oreilles.",
+   "tactique": "Arrive en masse et s'accroche. Favorisé dès qu'un autre affamé touche la même cible.",
+   "source": "The Great Hunger · Ravenous",
+   "image": ""
+  },
+  {
+   "id": "mere-matagot",
+   "camp": "damnes",
+   "faction": "La Grande Faim",
+   "nom": "Mère Matagot",
+   "role": "Monstre",
+   "menace": 14,
+   "blessures": 28,
+   "protection": 2,
+   "deplacement": 6,
+   "traits": [
+    "Grand",
+    "Effroi",
+    "Chef",
+    "Insensible"
+   ],
+   "armes": [
+    {
+     "nom": "Griffes putrides",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    },
+    {
+     "nom": "Coupe d'immondice",
+     "degats": "d6",
+     "portee": "rayon 3 m",
+     "particularites": "Zone ; test d'usure de Nerfs"
+    }
+   ],
+   "description": "Une matrone aveugle et gonflée, portée en palanquin par les affamés qu'elle enfante.",
+   "tactique": "Cadre de chair : un Affamé à 4,5 m peut prendre une attaque à sa place. Vider sa garde avant de frapper.",
+   "source": "The Great Hunger · Matagot Hag",
+   "image": ""
+  },
+  {
+   "id": "gregori-gula",
+   "camp": "damnes",
+   "faction": "La Grande Faim",
+   "nom": "Gregori Gula",
+   "role": "Monstre",
+   "menace": 14,
+   "blessures": 30,
+   "protection": 2,
+   "deplacement": 15,
+   "traits": [
+    "Grand",
+    "Effroi",
+    "Rapide"
+   ],
+   "armes": [
+    {
+     "nom": "Gueule verticale",
+     "degats": "d12",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    }
+   ],
+   "description": "Un ange déchu de chair molle, dont les ailes sont des lèvres et le torse une bouche.",
+   "tactique": "Faim dormante : la première fois qu'il tombe à 0, il se fige en masse de chair et revient au tour suivant avec 10 Blessures.",
+   "source": "The Great Hunger · Gregori Gula",
+   "image": ""
+  },
+  {
+   "id": "chien-de-l-enfer",
+   "camp": "damnes",
+   "faction": "Cour du Serpent",
+   "nom": "Chien de l'Enfer",
+   "role": "Chair à canon",
+   "menace": 11,
+   "blessures": 6,
+   "protection": 0,
+   "deplacement": 15,
+   "traits": [
+    "Rapide",
+    "Meute",
+    "Démon"
+   ],
+   "armes": [
+    {
+     "nom": "Morsure",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Molosse infernal, lâché par meutes dans le no man's land.",
+   "tactique": "Arrive vite et à plusieurs sur la même cible. Rester groupé et faire face.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "diablotin",
+   "camp": "damnes",
+   "faction": "Cour du Serpent",
+   "nom": "Diablotin",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 10,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Démon",
+    "Effroi"
+   ],
+   "armes": [
+    {
+     "nom": "Griffes",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Serviteur mineur de la Cour, rieur et vicieux.",
+   "tactique": "Harcèle les isolés. Vulnérable aux armes Sacrées.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "possede",
+   "camp": "damnes",
+   "faction": "Cour du Serpent",
+   "nom": "Possédé",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 15,
+   "traits": [
+    "Rapide",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Griffes et dents",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Un soldat — parfois un ancien camarade — dont un démon a pris le corps.",
+   "tactique": "Bondit sur les blessés. L'Exorcisme peut libérer l'homme au lieu de le tuer.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "demon-de-joug",
+   "camp": "damnes",
+   "faction": "Cour du Serpent",
+   "nom": "Démon de joug",
+   "role": "Soldat aguerri",
+   "menace": 11,
+   "blessures": 12,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Démon"
+   ],
+   "armes": [
+    {
+     "nom": "Poings massifs",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    },
+    {
+     "nom": "Fusil",
+     "degats": "d8",
+     "portee": "50 / 200 m",
+     "particularites": ""
+    }
+   ],
+   "description": "Démon déchu, gras et cornu, marqué au fer comme du bétail. Il hait son reflet.",
+   "tactique": "Pousse les Misérables devant lui. À trois ou plus, ils sont favorisés au contact.",
+   "source": "Court of the Seven-Headed Serpent · Yoke Fiends",
+   "image": ""
+  },
+  {
+   "id": "heraut-de-la-cour",
+   "camp": "damnes",
+   "faction": "Cour du Serpent",
+   "nom": "Héraut de la Cour",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 15,
+   "protection": 3,
+   "deplacement": 9,
+   "traits": [
+    "Démon",
+    "Chef"
+   ],
+   "armes": [
+    {
+     "nom": "Lame infernale",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Impie : la cible blessée fait un test d'usure de Nerfs"
+    }
+   ],
+   "description": "Messager d'une des sept têtes, il commande aux démons mineurs.",
+   "tactique": "Ses alliés sont favorisés au premier jet : abattez-le avant qu'ils agissent.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "preteur-de-la-cour",
+   "camp": "damnes",
+   "faction": "Cour du Serpent",
+   "nom": "Préteur de la Cour",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 15,
+   "protection": 3,
+   "deplacement": 15,
+   "traits": [
+    "Démon",
+    "Chef",
+    "Effroi",
+    "Rapide"
+   ],
+   "armes": [
+    {
+     "nom": "Lame infernale",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Impie : la cible blessée fait un test d'usure de Nerfs"
+    },
+    {
+     "nom": "Sort de péché",
+     "degats": "d8",
+     "portee": "20 m",
+     "particularites": "Ignore la Protection"
+    }
+   ],
+   "description": "Grand démon ailé, noble de la Cour, qui commande à une bande entière.",
+   "tactique": "Vole et choisit son combat. Plus le combat dure, plus il est fort : l'abattre vite.",
+   "source": "Court of the Seven-Headed Serpent · Praetor",
+   "image": ""
+  },
+  {
+   "id": "sorcier-de-la-cour",
+   "camp": "damnes",
+   "faction": "Cour du Serpent",
+   "nom": "Sorcier de la Cour",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 12,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Démon",
+    "Effroi"
+   ],
+   "armes": [
+    {
+     "nom": "Brasier infernal",
+     "degats": "d8",
+     "portee": "20 m, rayon 2 m",
+     "particularites": "Zone ; Enflammé (d4 par tour)"
+    },
+    {
+     "nom": "Bâton",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Lettré de l'Enfer qui puise sa magie dans la souffrance des esclaves.",
+   "tactique": "Reste derrière ses démons et enflamme les abris. Le prendre au contact.",
+   "source": "Court of the Seven-Headed Serpent · Sorcerer",
+   "image": ""
+  },
+  {
+   "id": "chevalier-infernal",
+   "camp": "damnes",
+   "faction": "Cour du Serpent",
+   "nom": "Chevalier infernal",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 15,
+   "protection": 3,
+   "deplacement": 6,
+   "traits": [
+    "Démon",
+    "Lourd"
+   ],
+   "armes": [
+    {
+     "nom": "Épée infernale",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Deux mains ; Impie"
+    }
+   ],
+   "description": "Démon en armure de fer infernal, gardien des seigneurs de la Cour.",
+   "tactique": "Magie du sang : une fois par combat, il sacrifie d6 Blessures pour rendre sa prochaine attaque Brutale et favorisée.",
+   "source": "Court of the Seven-Headed Serpent · Hell Knights",
+   "image": ""
+  },
+  {
+   "id": "chasseur-de-la-voie-de-gauche",
+   "camp": "damnes",
+   "faction": "Cour du Serpent",
+   "nom": "Chasseur de la Voie de gauche",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 13,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Démon",
+    "Lunette"
+   ],
+   "armes": [
+    {
+     "nom": "Arc du Léthé",
+     "degats": "d10",
+     "portee": "100 / 300 m",
+     "particularites": "Lunette ; la cible blessée fait un test d'usure de Nerfs"
+    },
+    {
+     "nom": "Couteau d'augure",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Il chasse les bêtes primordiales des confins de l'Enfer et lit l'avenir dans leurs entrailles.",
+   "tactique": "Marcheur d'ombre : une fois par combat, il disparaît et réapparaît à 15 m. Tire de loin, toujours à couvert.",
+   "source": "Court of the Seven-Headed Serpent · Hunter of the Left-Hand Path",
+   "image": ""
+  },
+  {
+   "id": "locuste-de-l-abime",
+   "camp": "damnes",
+   "faction": "Cour du Serpent",
+   "nom": "Locuste de l'abîme",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 14,
+   "protection": 3,
+   "deplacement": 15,
+   "traits": [
+    "Démon",
+    "Effroi",
+    "Rapide"
+   ],
+   "armes": [
+    {
+     "nom": "Lames-membres",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    },
+    {
+     "nom": "Dard",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": "La cible blessée fait un test d'usure de Nerfs"
+    }
+   ],
+   "description": "Insecte cuirassé de la taille d'un cheval, au visage presque humain.",
+   "tactique": "Vole au-dessus des lignes et tombe sur l'arrière. Deux attaques par tour au contact.",
+   "source": "Court of the Seven-Headed Serpent · Pit Locusts",
+   "image": ""
+  },
+  {
+   "id": "bete-de-l-abime",
+   "camp": "damnes",
+   "faction": "Cour du Serpent",
+   "nom": "Bête de l'abîme",
+   "role": "Monstre",
+   "menace": 14,
+   "blessures": 30,
+   "protection": 4,
+   "deplacement": 9,
+   "traits": [
+    "Démon",
+    "Effroi",
+    "Grand"
+   ],
+   "armes": [
+    {
+     "nom": "Écrasement",
+     "degats": "d12",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Une masse de chair et de crocs remontée des cercles inférieurs.",
+   "tactique": "Un combat désespéré. Ne peut pas se mettre à couvert : concentrez le feu Sacré.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "seigneur-bouc",
+   "camp": "damnes",
+   "faction": "Cour du Serpent",
+   "nom": "Seigneur bouc",
+   "role": "Monstre",
+   "menace": 15,
+   "blessures": 35,
+   "protection": 4,
+   "deplacement": 9,
+   "traits": [
+    "Démon",
+    "Effroi",
+    "Grand"
+   ],
+   "armes": [
+    {
+     "nom": "Hache d'airain",
+     "degats": "d12",
+     "portee": "allonge 3 m",
+     "particularites": "Brutal ; Allonge ; Deux mains"
+    }
+   ],
+   "description": "Démon à tête de bouc, haut comme une maison, qui mène les grands assauts.",
+   "tactique": "Frappe à 3 m et ignore 1 Protection. Rare : un par campagne, au sommet d'un arc.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "saint-profane",
+   "camp": "damnes",
+   "faction": "Cour du Serpent",
+   "nom": "Saint profané",
+   "role": "Monstre",
+   "menace": 15,
+   "blessures": 35,
+   "protection": 4,
+   "deplacement": 9,
+   "traits": [
+    "Démon",
+    "Effroi",
+    "Grand"
+   ],
+   "armes": [
+    {
+     "nom": "Lames multiples",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Trois attaques par tour"
+    },
+    {
+     "nom": "Chaîne de tourment",
+     "degats": "d6",
+     "portee": "allonge 3 m",
+     "particularites": "Allonge ; la cible est tirée au contact"
+    }
+   ],
+   "description": "Il devait devenir un saint. L'Enfer l'a détourné, et en a fait un trophée à plusieurs bras.",
+   "tactique": "Sommet d'un arc, un par campagne. Ne jamais rester à 3 m de lui sans arme Sacrée.",
+   "source": "Court of the Seven-Headed Serpent · Desecrated Saint",
+   "image": ""
+  },
+  {
+   "id": "sorcier-goetique",
+   "camp": "damnes",
+   "faction": "Mercenaires déchus",
+   "nom": "Sorcier goétique",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 14,
+   "protection": 3,
+   "deplacement": 9,
+   "traits": [
+    "Impie",
+    "Effroi"
+   ],
+   "armes": [
+    {
+     "nom": "Griffes de fer écorcheuses",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    },
+    {
+     "nom": "Regard nécrotique",
+     "degats": "d8",
+     "portee": "20 m",
+     "particularites": "La cible blessée fait un test d'usure de Nerfs"
+    }
+   ],
+   "description": "Créature façonnée par la Cour, louée aux Légions pour son art goétique.",
+   "tactique": "Portail goétique : une fois par combat, il ouvre une porte et réapparaît à 15 m, au cœur des lignes.",
+   "source": "Mercenaries · Goetic Warlock",
+   "image": ""
+  },
+  {
+   "id": "mangeur-de-peches",
+   "camp": "damnes",
+   "faction": "Mercenaires déchus",
+   "nom": "Mangeur de péchés",
+   "role": "Monstre",
+   "menace": 14,
+   "blessures": 28,
+   "protection": 4,
+   "deplacement": 9,
+   "traits": [
+    "Démon",
+    "Effroi"
+   ],
+   "armes": [
+    {
+     "nom": "Masse attendrisseuse",
+     "degats": "d12",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    }
+   ],
+   "description": "Un démon obèse qui avale les coupables, et pour qui tout le monde est coupable.",
+   "tactique": "Dévorer : une fois par combat, jet sous sa Menace pour avaler un ennemi à terre au contact. Il regagne d6 Blessures.",
+   "source": "Mercenaries · Sin Eater",
+   "image": ""
+  },
+  {
+   "id": "nuee-de-rats-de-tranchee",
+   "camp": "damnes",
+   "faction": "Autres menaces",
+   "nom": "Nuée de rats de tranchée",
+   "role": "Chair à canon",
+   "menace": 9,
+   "blessures": 6,
+   "protection": 0,
+   "deplacement": 9,
+   "traits": [
+    "Meute",
+    "Insensible"
+   ],
+   "armes": [
+    {
+     "nom": "Morsures",
+     "degats": "d4",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Des rats gras de chair humaine, qui se déplacent comme un seul corps.",
+   "tactique": "Occupe 1 case. Le feu et les zones sont les meilleures réponses.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "mort-de-tranchee",
+   "camp": "damnes",
+   "faction": "Autres menaces",
+   "nom": "Mort de tranchée",
+   "role": "Chair à canon",
+   "menace": 9,
+   "blessures": 10,
+   "protection": 0,
+   "deplacement": 6,
+   "traits": [
+    "Insensible",
+    "Effroi"
+   ],
+   "armes": [
+    {
+     "nom": "Griffes",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Les morts du no man's land qui se relèvent la nuit.",
+   "tactique": "Lent mais increvable. Souvent en nombre, dans la boue et les barbelés.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "chevalier-hebraique-dechu",
+   "camp": "damnes",
+   "faction": "Autres menaces",
+   "nom": "Chevalier hébraïque déchu",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 14,
+   "protection": 3,
+   "deplacement": 6,
+   "traits": [
+    "Lourd",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Épée maudite",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Impie : la cible blessée fait un test d'usure de Nerfs"
+    },
+    {
+     "nom": "Bouclier brisé",
+     "degats": "+2 Protection",
+     "portee": "de face",
+     "particularites": "Déjà compté : Protection 5 de face"
+    }
+   ],
+   "description": "Un chevalier qui a pactisé pour sauver sa ville assiégée. La ville est tombée quand même ; le pacte, lui, tient toujours.",
+   "tactique": "Se bat sans haine ni joie, comme on tient une promesse. On peut lui parler : il se souvient de ce qu'il défendait.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "chevalier-de-l-avarice",
+   "camp": "damnes",
+   "faction": "Autres menaces",
+   "nom": "Chevalier de l'avarice",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 14,
+   "protection": 3,
+   "deplacement": 6,
+   "traits": [
+    "Lourd",
+    "Impie"
+   ],
+   "armes": [
+    {
+     "nom": "Épée à deux mains",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Deux mains"
+    }
+   ],
+   "description": "Un chevalier qui a vendu son ordre pour de l'or, et son âme avec.",
+   "tactique": "Négocie avant de combattre. On peut l'acheter, mais le prix est toujours trop haut.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "conscrit-de-la-croisade",
+   "camp": "fideles",
+   "faction": "Nouvelle-Antioche",
+   "nom": "Conscrit de la Croisade",
+   "role": "Chair à canon",
+   "menace": 10,
+   "blessures": 8,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Fusil",
+     "degats": "d8",
+     "portee": "50 / 200 m",
+     "particularites": "Baïonnette"
+    },
+    {
+     "nom": "Baïonnette",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Un jeune homme de toute la chrétienté, envoyé au front après six semaines d'instruction.",
+   "tactique": "Tient la ligne tant que son sergent tient. Sans chef, il peut paniquer.",
+   "source": "New Antioch, Free State of Prussia · Yeomen",
+   "image": ""
+  },
+  {
+   "id": "chien-de-la-brigade-rouge",
+   "camp": "fideles",
+   "faction": "Nouvelle-Antioche",
+   "nom": "Chien de la Brigade rouge",
+   "role": "Chair à canon",
+   "menace": 9,
+   "blessures": 6,
+   "protection": 0,
+   "deplacement": 15,
+   "traits": [
+    "Rapide",
+    "Meute"
+   ],
+   "armes": [
+    {
+     "nom": "Morsure",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Chien de guerre de la Brigade rouge, fidèle jusqu'à la mort, qui apporte grenades et munitions aux siens.",
+   "tactique": "Court entre les trous d'obus. Un chien au contact d'un allié peut lui donner une grenade.",
+   "source": "The Red Brigade · Trench Dogs",
+   "image": ""
+  },
+  {
+   "id": "mitrailleur-de-la-croisade",
+   "camp": "fideles",
+   "faction": "Nouvelle-Antioche",
+   "nom": "Mitrailleur de la Croisade",
+   "role": "Soldat aguerri",
+   "menace": 11,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Mitrailleuse légère",
+     "degats": "d10",
+     "portee": "50 / 200 m",
+     "particularites": "Rafale ; Lourde"
+    },
+    {
+     "nom": "Pistolet",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Utilisable au contact"
+    }
+   ],
+   "description": "Le nid de mitrailleuse béni qui garde chaque saillant d'Antioche.",
+   "tactique": "Pose le trépied et cloue les assaillants. Le contourner ou l'aveugler à la fumée.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "sergent-de-nouvelle-antioche",
+   "camp": "fideles",
+   "faction": "Nouvelle-Antioche",
+   "nom": "Sergent de Nouvelle-Antioche",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 11,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Chef"
+   ],
+   "armes": [
+    {
+     "nom": "Pistolet",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Utilisable au contact"
+    },
+    {
+     "nom": "Sabre",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Un sous-officier de carrière, qui a vu plus de démons que de prêtres.",
+   "tactique": "Tient ses hommes à 9 m. Le tuer met les conscrits à l'épreuve.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "troupier-de-choc",
+   "camp": "fideles",
+   "faction": "Nouvelle-Antioche",
+   "nom": "Troupier de choc",
+   "role": "Soldat aguerri",
+   "menace": 11,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Meute"
+   ],
+   "armes": [
+    {
+     "nom": "Pistolet-mitrailleur",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Rafale"
+    },
+    {
+     "nom": "Hache de tranchée",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Fantassin d'assaut entraîné au nettoyage de tranchées, grenades et pelle affûtée.",
+   "tactique": "Arrive vite et en groupe. Toujours au contact en fin de tour.",
+   "source": "New Antioch · Shock Troopers",
+   "image": ""
+  },
+  {
+   "id": "ingenieur-de-combat",
+   "camp": "fideles",
+   "faction": "Nouvelle-Antioche",
+   "nom": "Ingénieur de combat",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 11,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Fusil de tranchée",
+     "degats": "d8",
+     "portee": "15 / 50 m",
+     "particularites": "Utilisable au contact"
+    },
+    {
+     "nom": "Bouclier de tranchée",
+     "degats": "+1 Protection",
+     "portee": "de face",
+     "particularites": "Déjà compté : Protection 3 de face"
+    }
+   ],
+   "description": "Lourdement protégé, il désamorce les pièges, coupe les barbelés et fait sauter les obélisques impies.",
+   "tactique": "Ouvre le chemin aux autres. Le neutraliser bloque l'avance ennemie dans les barbelés.",
+   "source": "New Antioch, Free State of Prussia · Combat Engineers",
+   "image": ""
+  },
+  {
+   "id": "infirmier-de-combat",
+   "camp": "fideles",
+   "faction": "Nouvelle-Antioche",
+   "nom": "Infirmier de combat",
+   "role": "Soldat aguerri",
+   "menace": 11,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Pistolet",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Utilisable au contact"
+    },
+    {
+     "nom": "Miséricorde",
+     "degats": "d4",
+     "portee": "Corps à corps",
+     "particularites": "Contre un ennemi à terre : Brutal, dégâts doublés"
+    }
+   ],
+   "description": "Il remet les siens sur pied entre deux salves, et achève les ennemis tombés.",
+   "tactique": "Une action : un allié au contact récupère d6 Blessures. L'abattre avant qu'il relève tout le monde.",
+   "source": "New Antioch, Free State of Prussia · Combat Medic",
+   "image": ""
+  },
+  {
+   "id": "lieutenant",
+   "camp": "fideles",
+   "faction": "Nouvelle-Antioche",
+   "nom": "Lieutenant",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 13,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Chef"
+   ],
+   "armes": [
+    {
+     "nom": "Pistolet automatique",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Rafale ; Utilisable au contact"
+    },
+    {
+     "nom": "Sabre d'officier",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Officier de section, fils de famille ou soldat sorti du rang, qui équipe ses hommes en pillant le no man's land.",
+   "tactique": "« Halte au feu ! » : une fois par combat, il force un ennemi à agir immédiatement, avant qu'il ne soit prêt.",
+   "source": "New Antioch · Lieutenant",
+   "image": ""
+  },
+  {
+   "id": "fantassin-mecanise",
+   "camp": "fideles",
+   "faction": "Nouvelle-Antioche",
+   "nom": "Fantassin mécanisé",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 15,
+   "protection": 3,
+   "deplacement": 6,
+   "traits": [
+    "Lourd",
+    "Insensible"
+   ],
+   "armes": [
+    {
+     "nom": "Mitrailleuse lourde",
+     "degats": "d10",
+     "portee": "50 / 200 m",
+     "particularites": "Rafale ; Lourde"
+    },
+    {
+     "nom": "Poing blindé",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    }
+   ],
+   "description": "Un soldat enfermé dans une armure à moteur, qui avance sous le feu comme sous la pluie.",
+   "tactique": "Inébranlable : il ne tombe jamais à terre avant 0. Le harceler à distance, il ne court pas.",
+   "source": "New Antioch, Free State of Prussia · Mechanized Heavy Infantry",
+   "image": ""
+  },
+  {
+   "id": "communiant-ecarlate",
+   "camp": "fideles",
+   "faction": "Nouvelle-Antioche",
+   "nom": "Communiant écarlate",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 15,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Fanatique",
+    "Effroi"
+   ],
+   "armes": [
+    {
+     "nom": "Masse lourde",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Deux mains"
+    },
+    {
+     "nom": "Cloche d'expiation",
+     "degats": "—",
+     "portee": "rayon 6 m",
+     "particularites": "Une fois par combat : test d'usure de Nerfs pour tous les ennemis"
+    }
+   ],
+   "description": "Ancien communiant brisé, venu chercher dans la Brigade rouge des blessures qui fassent taire les autres.",
+   "tactique": "Force par la douleur : favorisé au contact dès qu'il a perdu la moitié de ses Blessures.",
+   "source": "The Red Brigade · Crimson Communicant",
+   "image": ""
+  },
+  {
+   "id": "grenadier-d-assaut-prussien",
+   "camp": "fideles",
+   "faction": "État libre de Prusse",
+   "nom": "Grenadier d'assaut prussien",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 11,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Meute"
+   ],
+   "armes": [
+    {
+     "nom": "Grenade ×4",
+     "degats": "d10",
+     "portee": "20 m, rayon 3 m",
+     "particularites": "Zone ; raté : dévie"
+    },
+    {
+     "nom": "Masse cloutée",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    }
+   ],
+   "description": "Troupe de choc de l'État libre de Prusse, spécialiste des coups de main.",
+   "tactique": "Grenade, puis assaut au contact à plusieurs. Souvent en embuscade.",
+   "source": "Free State of Prussia · Stosstruppen",
+   "image": ""
+  },
+  {
+   "id": "sapeur-prussien",
+   "camp": "fideles",
+   "faction": "État libre de Prusse",
+   "nom": "Sapeur prussien",
+   "role": "Soldat aguerri",
+   "menace": 11,
+   "blessures": 11,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Charge explosive ×2",
+     "degats": "2d10",
+     "portee": "posée, rayon 5 m",
+     "particularites": "Zone ; une action pour la poser"
+    },
+    {
+     "nom": "Pelle",
+     "degats": "d4",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Il creuse sous les lignes et fait sauter ce qu'il trouve.",
+   "tactique": "Sa présence annonce une mine. L'intercepter avant qu'il pose sa charge.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "hauptmann",
+   "camp": "fideles",
+   "faction": "État libre de Prusse",
+   "nom": "Hauptmann",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 14,
+   "protection": 3,
+   "deplacement": 9,
+   "traits": [
+    "Chef"
+   ],
+   "armes": [
+    {
+     "nom": "Épée fend-char",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Brutal ; Deux mains"
+    },
+    {
+     "nom": "Pistolet automatique",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Rafale ; Utilisable au contact"
+    }
+   ],
+   "description": "Capitaine prussien en armure articulée, qui charge en tête de ses Stosstruppen.",
+   "tactique": "Mène l'assaut au contact. Ses alliés à 9 m sont favorisés à leur premier jet : l'abattre en premier.",
+   "source": "Free State of Prussia · Hauptmann",
+   "image": ""
+  },
+  {
+   "id": "feldkaplan",
+   "camp": "fideles",
+   "faction": "État libre de Prusse",
+   "nom": "Feldkaplan",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 13,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Sacré",
+    "Fanatique"
+   ],
+   "armes": [
+    {
+     "nom": "Grande épée bénie",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Sacrée ; Deux mains"
+    }
+   ],
+   "description": "Aumônier prussien aux ailes de bois sculpté, enveloppé de la fumée sainte qu'il respire.",
+   "tactique": "Fumée sainte : une fois par combat, les alliés à 3 m réussissent automatiquement leur prochain test de Nerfs.",
+   "source": "Free State of Prussia · Feldkaplan",
+   "image": ""
+  },
+  {
+   "id": "garde-suisse",
+   "camp": "fideles",
+   "faction": "États pontificaux",
+   "nom": "Garde suisse",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 12,
+   "protection": 3,
+   "deplacement": 6,
+   "traits": [
+    "Lourd"
+   ],
+   "armes": [
+    {
+     "nom": "Hallebarde",
+     "degats": "d10",
+     "portee": "allonge 3 m",
+     "particularites": "Allonge ; Deux mains"
+    }
+   ],
+   "description": "La garde du Saint-Siège, en armure et hallebarde comme il y a quatre siècles.",
+   "tactique": "Tient les passages étroits. Lent : le harceler à distance.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "pretre-tireur",
+   "camp": "fideles",
+   "faction": "États pontificaux",
+   "nom": "Prêtre tireur",
+   "role": "Soldat aguerri",
+   "menace": 13,
+   "blessures": 9,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Lunette",
+    "Sacré"
+   ],
+   "armes": [
+    {
+     "nom": "Fusil à lunette",
+     "degats": "d10",
+     "portee": "100 / 400 m",
+     "particularites": "Lunette ; Sacrée"
+    }
+   ],
+   "description": "Il bénit chaque balle avant de la glisser dans la culasse.",
+   "tactique": "Vise les porteurs de Dons en priorité : ses balles leur font double dégât.",
+   "source": "New Antioch, Free State of Prussia · Sniper Priests",
+   "image": ""
+  },
+  {
+   "id": "aumonier-de-campagne",
+   "camp": "fideles",
+   "faction": "États pontificaux",
+   "nom": "Aumônier de campagne",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Sacré",
+    "Chef"
+   ],
+   "armes": [
+    {
+     "nom": "Fléau",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Sacrée"
+    },
+    {
+     "nom": "Eau bénite ×3",
+     "degats": "d6",
+     "portee": "10 m",
+     "particularites": "Ne blesse que l'impie ; ignore la Protection"
+    }
+   ],
+   "description": "Le prêtre de la compagnie, qui prêche sous le feu.",
+   "tactique": "Galvanise les soldats proches. Le réduire au silence brise leur élan.",
+   "source": "New Antioch · Trench Cleric",
+   "image": ""
+  },
+  {
+   "id": "inquisiteur",
+   "camp": "fideles",
+   "faction": "États pontificaux",
+   "nom": "Inquisiteur",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 13,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Chef",
+    "Sacré",
+    "Fanatique"
+   ],
+   "armes": [
+    {
+     "nom": "Pistolet",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Utilisable au contact"
+    },
+    {
+     "nom": "Épée bénie",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Sacrée"
+    }
+   ],
+   "description": "Il traque l'hérésie partout, dans les deux camps. Face aux Damnés : effet d'Effroi.",
+   "tactique": "Ne recule jamais. Les Damnés savent ce qui les attend s'ils sont pris.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "chevalier-templier",
+   "camp": "fideles",
+   "faction": "États pontificaux",
+   "nom": "Chevalier templier",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 15,
+   "protection": 3,
+   "deplacement": 6,
+   "traits": [
+    "Lourd",
+    "Sacré"
+   ],
+   "armes": [
+    {
+     "nom": "Épée bénie à deux mains",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Sacrée ; Deux mains"
+    }
+   ],
+   "description": "Moine-soldat d'un ordre militaire, en plaques gravées de prières.",
+   "tactique": "Va droit au porteur de Don le plus marqué. Ses coups doublent contre les impies.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "anachorete-de-sanctuaire",
+   "camp": "fideles",
+   "faction": "États pontificaux",
+   "nom": "Anachorète de sanctuaire",
+   "role": "Monstre",
+   "menace": 13,
+   "blessures": 25,
+   "protection": 4,
+   "deplacement": 6,
+   "traits": [
+    "Sacré",
+    "Insensible",
+    "Lourd",
+    "Effroi"
+   ],
+   "armes": [
+    {
+     "nom": "Fléau mécanique",
+     "degats": "d12",
+     "portee": "Corps à corps",
+     "particularites": "Sacrée"
+    }
+   ],
+   "description": "Un ermite scellé dans une armure à vapeur. Rare : une fois par campagne.",
+   "tactique": "Machine sainte implacable. L'éviter, l'immobiliser, ou le noyer sous le nombre.",
+   "source": "Trench Pilgrims, Procession · Anchorite Shrine",
+   "image": ""
+  },
+  {
+   "id": "flagellant",
+   "camp": "fideles",
+   "faction": "Pèlerins des Tranchées",
+   "nom": "Flagellant",
+   "role": "Chair à canon",
+   "menace": 9,
+   "blessures": 7,
+   "protection": 0,
+   "deplacement": 9,
+   "traits": [
+    "Fanatique"
+   ],
+   "armes": [
+    {
+     "nom": "Fléau",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Sacrée"
+    }
+   ],
+   "description": "Pénitent au dos lacéré, qui court vers l'ennemi en chantant.",
+   "tactique": "Charge sans réfléchir. Les tests de Nerfs ne l'arrêtent pas.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "pelerin-fanatique",
+   "camp": "fideles",
+   "faction": "Pèlerins des Tranchées",
+   "nom": "Pèlerin fanatique",
+   "role": "Chair à canon",
+   "menace": 9,
+   "blessures": 8,
+   "protection": 0,
+   "deplacement": 9,
+   "traits": [
+    "Fanatique",
+    "Meute"
+   ],
+   "armes": [
+    {
+     "nom": "Masse",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    },
+    {
+     "nom": "Torche",
+     "degats": "d4",
+     "portee": "Corps à corps",
+     "particularites": "Enflammé"
+    }
+   ],
+   "description": "Un croyant parti de lui-même en croisade, avec sa procession.",
+   "tactique": "Attaque en foule la même cible. Ne fuit jamais.",
+   "source": "Trench Pilgrims · Trench Pilgrims",
+   "image": ""
+  },
+  {
+   "id": "prisonnier-ecclesiastique",
+   "camp": "fideles",
+   "faction": "Pèlerins des Tranchées",
+   "nom": "Prisonnier ecclésiastique",
+   "role": "Chair à canon",
+   "menace": 9,
+   "blessures": 6,
+   "protection": 0,
+   "deplacement": 9,
+   "traits": [
+    "Fanatique"
+   ],
+   "armes": [
+    {
+     "nom": "Chaînes",
+     "degats": "d4",
+     "portee": "Corps à corps",
+     "particularites": ""
+    },
+    {
+     "nom": "Dispositif de martyre",
+     "degats": "2d10",
+     "portee": "rayon 3 m",
+     "particularites": "Zone ; explose à 0 Blessure ou quand il le décide"
+    }
+   ],
+   "description": "Un condamné qui a choisi de racheter sa faute en mourant au milieu des hérétiques.",
+   "tactique": "Court vers le groupe ennemi le plus serré. L'abattre de loin, jamais au contact.",
+   "source": "Trench Pilgrims, Procession · Ecclesiastic Prisoners",
+   "image": ""
+  },
+  {
+   "id": "religieuse-stigmatisee",
+   "camp": "fideles",
+   "faction": "Pèlerins des Tranchées",
+   "nom": "Religieuse stigmatisée",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 15,
+   "traits": [
+    "Rapide",
+    "Sacré"
+   ],
+   "armes": [
+    {
+     "nom": "Lames jumelles",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Sacrée ; deux attaques"
+    },
+    {
+     "nom": "Pistolet",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Utilisable au contact"
+    }
+   ],
+   "description": "Moniale guerrière dont les plaies saignent sans jamais la tuer.",
+   "tactique": "Ses stigmates se referment : elle récupère 1 Blessure au début de chacun de ses tours.",
+   "source": "Trench Pilgrims, Procession · Stigmatic Nuns",
+   "image": ""
+  },
+  {
+   "id": "prophete-de-guerre",
+   "camp": "fideles",
+   "faction": "Pèlerins des Tranchées",
+   "nom": "Prophète de guerre",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 13,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Chef",
+    "Sacré",
+    "Fanatique"
+   ],
+   "armes": [
+    {
+     "nom": "Masse bénie",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Sacrée"
+    },
+    {
+     "nom": "Pistolet",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Utilisable au contact"
+    }
+   ],
+   "description": "Il a vu Dieu dans la boue et entraîne les foules vers les champs de bataille sacrés.",
+   "tactique": "Imposition des mains : une action, un allié à 9 m récupère d6 Blessures.",
+   "source": "Trench Pilgrims · War Prophet",
+   "image": ""
+  },
+  {
+   "id": "communiant",
+   "camp": "fideles",
+   "faction": "Pèlerins des Tranchées",
+   "nom": "Communiant",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 15,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Fanatique",
+    "Insensible"
+   ],
+   "armes": [
+    {
+     "nom": "Croix de communiant",
+     "degats": "d12",
+     "portee": "Corps à corps",
+     "particularites": "Brutal ; Deux mains"
+    }
+   ],
+   "description": "Un pénitent à qui l'on a cloué une croix de fer dans la chair. Il ne voit presque plus rien.",
+   "tactique": "Garde du corps : prend à sa place une attaque visant un pèlerin à 1,5 m. Inutile à distance.",
+   "source": "Trench Pilgrims, Procession · Communicant",
+   "image": ""
+  },
+  {
+   "id": "castigateur",
+   "camp": "fideles",
+   "faction": "Pèlerins des Tranchées",
+   "nom": "Castigateur",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 13,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Chef",
+    "Fanatique"
+   ],
+   "armes": [
+    {
+     "nom": "Encensoir",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Sacrée"
+    },
+    {
+     "nom": "Fouet",
+     "degats": "d4",
+     "portee": "allonge 3 m",
+     "particularites": "Allonge"
+    }
+   ],
+   "description": "Il pèse les péchés de chaque pèlerin et leur fait porter des pierres à la mesure de leurs fautes.",
+   "tactique": "Orthodoxie : une fois par combat, tous les alliés à terre à 12 m se relèvent.",
+   "source": "Trench Pilgrims, Procession · Castigator",
+   "image": ""
+  },
+  {
+   "id": "pelerin-lepreux",
+   "camp": "fideles",
+   "faction": "Procession de l'Affliction sacrée",
+   "nom": "Pèlerin lépreux",
+   "role": "Chair à canon",
+   "menace": 10,
+   "blessures": 8,
+   "protection": 0,
+   "deplacement": 9,
+   "traits": [
+    "Fanatique",
+    "Meute"
+   ],
+   "armes": [
+    {
+     "nom": "Fléau",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    },
+    {
+     "nom": "Fusil",
+     "degats": "d8",
+     "portee": "50 / 200 m",
+     "particularites": ""
+    }
+   ],
+   "description": "Malade de toutes les nations, il porte son affliction comme une bénédiction.",
+   "tactique": "Avance avec les autres sans jamais reculer. S'il meurt, il pourra revenir en Pénitent martyr.",
+   "source": "Procession of the Sacred Affliction · Leper-Pilgrims",
+   "image": ""
+  },
+  {
+   "id": "penitent-martyr",
+   "camp": "fideles",
+   "faction": "Procession de l'Affliction sacrée",
+   "nom": "Pénitent martyr",
+   "role": "Soldat aguerri",
+   "menace": 11,
+   "blessures": 12,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Fanatique",
+    "Insensible"
+   ],
+   "armes": [
+    {
+     "nom": "Fléau",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Sacrée"
+    }
+   ],
+   "description": "Un pèlerin tombé au combat, relevé par la Procession. Il ne sait plus avoir peur.",
+   "tactique": "Increvable et sans frayeur : il faut le réduire à 0 pour l'arrêter.",
+   "source": "Procession of the Sacred Affliction · Martyr Penitent",
+   "image": ""
+  },
+  {
+   "id": "prophete-lazariste",
+   "camp": "fideles",
+   "faction": "Procession de l'Affliction sacrée",
+   "nom": "Prophète lazariste",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 13,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Chef",
+    "Sacré",
+    "Fanatique"
+   ],
+   "armes": [
+    {
+     "nom": "Bâton de saint Lazare",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Sacrée"
+    }
+   ],
+   "description": "Rongé par la lèpre, il prêche que Dieu redonne la vie là où tout est perdu.",
+   "tactique": "Don du sacrement : une action, un allié à 9 m récupère d6 Blessures. (Le Communiant et le Castigateur lazaristes utilisent les fiches des Pèlerins.)",
+   "source": "Procession of the Sacred Affliction · Lazarist Prophet",
+   "image": ""
+  },
+  {
+   "id": "highlander-d-alba",
+   "camp": "fideles",
+   "faction": "Nations de la Croisade",
+   "nom": "Highlander d'Alba",
+   "role": "Soldat aguerri",
+   "menace": 11,
+   "blessures": 12,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Meute"
+   ],
+   "armes": [
+    {
+     "nom": "Claymore",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Deux mains"
+    },
+    {
+     "nom": "Fusil",
+     "degats": "d8",
+     "portee": "50 / 200 m",
+     "particularites": ""
+    }
+   ],
+   "description": "Fantassin du Royaume d'Alba, qui charge au son de la cornemuse.",
+   "tactique": "Charge en ligne droite (favorisé) et frappe à plusieurs.",
+   "source": "New Antioch · Kingdom of Alba Assault Detachment",
+   "image": ""
+  },
+  {
+   "id": "tirailleur-abyssin",
+   "camp": "fideles",
+   "faction": "Nations de la Croisade",
+   "nom": "Tirailleur abyssin",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 15,
+   "traits": [
+    "Rapide"
+   ],
+   "armes": [
+    {
+     "nom": "Fusil",
+     "degats": "d8",
+     "portee": "50 / 200 m",
+     "particularites": ""
+    },
+    {
+     "nom": "Couteau de tranchée",
+     "degats": "d4",
+     "portee": "Corps à corps",
+     "particularites": "Discret"
+    }
+   ],
+   "description": "Éclaireur d'Abyssinie, qui connaît chaque ravine du front.",
+   "tactique": "Tire, bouge, tire. Prend l'escouade de flanc.",
+   "source": "New Antioch · Expeditionary Forces of Abyssinia",
+   "image": ""
+  },
+  {
+   "id": "chevalier-hebraique",
+   "camp": "fideles",
+   "faction": "Nations de la Croisade",
+   "nom": "Chevalier hébraïque",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 14,
+   "protection": 3,
+   "deplacement": 6,
+   "traits": [
+    "Lourd",
+    "Sacré"
+   ],
+   "armes": [
+    {
+     "nom": "Épée bénie",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Sacrée"
+    },
+    {
+     "nom": "Bouclier",
+     "degats": "+2 Protection",
+     "portee": "de face",
+     "particularites": "Déjà compté : Protection 5 de face"
+    }
+   ],
+   "description": "Chevalier des communautés juives alliées contre l'Enfer, héritier d'un serment de défense plus ancien que la Croisade.",
+   "tactique": "Tient la brèche, bouclier levé, et protège les siens. Le prendre de flanc ou de dos lui retire le bouclier.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "azab",
+   "camp": "fideles",
+   "faction": "Sultanat du Mur de Fer",
+   "nom": "Azab",
+   "role": "Chair à canon",
+   "menace": 10,
+   "blessures": 7,
+   "protection": 0,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Mousquet",
+     "degats": "d8",
+     "portee": "50 / 200 m",
+     "particularites": ""
+    },
+    {
+     "nom": "Couteau",
+     "degats": "d4",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Fantassin léger du Mur de Fer, levé en masse dans les provinces du Sultanat.",
+   "tactique": "Tirailleur : peut tirer puis se replier à couvert dans le même tour.",
+   "source": "Sultanate of the Iron Wall · Azebs",
+   "image": ""
+  },
+  {
+   "id": "homoncule-de-takwin",
+   "camp": "fideles",
+   "faction": "Sultanat du Mur de Fer",
+   "nom": "Homoncule de Takwin",
+   "role": "Chair à canon",
+   "menace": 9,
+   "blessures": 8,
+   "protection": 0,
+   "deplacement": 9,
+   "traits": [
+    "Insensible"
+   ],
+   "armes": [
+    {
+     "nom": "Poings",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Petit être de glaise et de formules, créé par les alchimistes et recréé après chaque mort.",
+   "tactique": "Sert de bouclier aux alchimistes. On peut le détruire, il reviendra au combat suivant.",
+   "source": "Sultanate of the Iron Wall · Takwin Homunculus",
+   "image": ""
+  },
+  {
+   "id": "alchimiste-du-sultanat",
+   "camp": "fideles",
+   "faction": "Sultanat du Mur de Fer",
+   "nom": "Alchimiste du Sultanat",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Feu grégeois ×4",
+     "degats": "d6",
+     "portee": "15 m, rayon 2 m",
+     "particularites": "Zone ; Enflammé (d4 par tour)"
+    },
+    {
+     "nom": "Sabre courbe",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Savant de la Maison de la Sagesse, qui lance la flamme qu'on n'éteint pas.",
+   "tactique": "Enflamme les abris et les groupes. Se replie dès qu'on l'approche.",
+   "source": "Sultanate of the Iron Wall · Jabirean Alchemist",
+   "image": ""
+  },
+  {
+   "id": "sapeur-du-sultanat",
+   "camp": "fideles",
+   "faction": "Sultanat du Mur de Fer",
+   "nom": "Sapeur du Sultanat",
+   "role": "Soldat aguerri",
+   "menace": 11,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Pelle",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": ""
+    },
+    {
+     "nom": "Tromblon",
+     "degats": "d8",
+     "portee": "10 m, cône",
+     "particularites": "Zone"
+    }
+   ],
+   "description": "Mineur et démineur, il creuse sous le Mur de Fer depuis des générations.",
+   "tactique": "Désamorce les mines au passage et creuse un abri en un tour.",
+   "source": "Sultanate of the Iron Wall · Sultanate Sappers",
+   "image": ""
+  },
+  {
+   "id": "lion-de-jabir",
+   "camp": "fideles",
+   "faction": "Sultanat du Mur de Fer",
+   "nom": "Lion de Jabir",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 12,
+   "protection": 1,
+   "deplacement": 15,
+   "traits": [
+    "Rapide",
+    "Insensible"
+   ],
+   "armes": [
+    {
+     "nom": "Griffes d'airain",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "La cible ne peut pas s'éloigner de son contact"
+    }
+   ],
+   "description": "Lion artificiel de bronze et d'alchimie, sorti des ateliers de la Maison de la Sagesse.",
+   "tactique": "Bondit sur un tireur et le cloue sur place. Il ne saigne pas : il faut le briser.",
+   "source": "Sultanate of the Iron Wall · Lions of Jabir",
+   "image": ""
+  },
+  {
+   "id": "janissaire",
+   "camp": "fideles",
+   "faction": "Sultanat du Mur de Fer",
+   "nom": "Janissaire",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 12,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Jezail",
+     "degats": "d10",
+     "portee": "100 / 300 m",
+     "particularites": ""
+    },
+    {
+     "nom": "Kilij",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    }
+   ],
+   "description": "Soldat d'élite du Sultan, robuste et discipliné, qui tire juste et charge au tambour.",
+   "tactique": "Tient la ligne et tire loin. Plus rapide en présence d'un musicien.",
+   "source": "Sultanate of the Iron Wall · Janissaries",
+   "image": ""
+  },
+  {
+   "id": "assassin-d-alamut",
+   "camp": "fideles",
+   "faction": "Sultanat du Mur de Fer",
+   "nom": "Assassin d'Alamut",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 12,
+   "protection": 1,
+   "deplacement": 15,
+   "traits": [
+    "Rapide"
+   ],
+   "armes": [
+    {
+     "nom": "Lame empoisonnée",
+     "degats": "d6",
+     "portee": "Corps à corps",
+     "particularites": "Discret ; Brutal"
+    },
+    {
+     "nom": "Pistolet",
+     "degats": "d6",
+     "portee": "10 / 30 m",
+     "particularites": "Utilisable au contact"
+    }
+   ],
+   "description": "Personne ne le voit venir. Il frappe un chef, puis disparaît.",
+   "tactique": "Ouvre le combat par surprise (favorisé, Discret). Vise l'officier ou le prêtre noir.",
+   "source": "Sultanate of the Iron Wall · Sultanate Assassin",
+   "image": ""
+  },
+  {
+   "id": "yuzbas",
+   "camp": "fideles",
+   "faction": "Sultanat du Mur de Fer",
+   "nom": "Yüzbaşı",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 14,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Chef",
+    "Fanatique"
+   ],
+   "armes": [
+    {
+     "nom": "Kilij",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": ""
+    },
+    {
+     "nom": "Jezail",
+     "degats": "d10",
+     "portee": "100 / 300 m",
+     "particularites": ""
+    }
+   ],
+   "description": "Capitaine de cent hommes, souvent ancien janissaire, que rien ne fait reculer.",
+   "tactique": "Avance au son des tambours du mehter : il court plus vite près d'un musicien allié.",
+   "source": "Sultanate of the Iron Wall · Yüzbaşı",
+   "image": ""
+  },
+  {
+   "id": "colosse-du-mur-de-fer",
+   "camp": "fideles",
+   "faction": "Sultanat du Mur de Fer",
+   "nom": "Colosse du Mur de Fer",
+   "role": "Monstre",
+   "menace": 14,
+   "blessures": 35,
+   "protection": 4,
+   "deplacement": 6,
+   "traits": [
+    "Grand",
+    "Insensible"
+   ],
+   "armes": [
+    {
+     "nom": "Poing d'airain",
+     "degats": "d12",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    }
+   ],
+   "description": "Automate de siège des ingénieurs du Sultanat, mû par la vapeur et des versets gravés.",
+   "tactique": "Brise les lignes et les barricades. Ignore les Blessures graves : il faut tout lui retirer.",
+   "source": "",
+   "image": ""
+  },
+  {
+   "id": "taureau-d-airain",
+   "camp": "fideles",
+   "faction": "Sultanat du Mur de Fer",
+   "nom": "Taureau d'airain",
+   "role": "Monstre",
+   "menace": 14,
+   "blessures": 32,
+   "protection": 4,
+   "deplacement": 6,
+   "traits": [
+    "Grand",
+    "Insensible"
+   ],
+   "armes": [
+    {
+     "nom": "Charge du bélier",
+     "degats": "d12",
+     "portee": "Corps à corps",
+     "particularites": "Brutal ; la cible est projetée de 3 m"
+    },
+    {
+     "nom": "Canon d'airain",
+     "degats": "2d10",
+     "portee": "50 / 200 m",
+     "particularites": "Lourde"
+    }
+   ],
+   "description": "Automate de bronze, mi-taureau mi-canon, qui enfonce les tranchées.",
+   "tactique": "Bélier vivant : sa charge renverse tout ce qu'elle touche. Ne pas rester dans son axe.",
+   "source": "Sultanate of the Iron Wall · Brazen Bull",
+   "image": ""
+  },
+  {
+   "id": "moine-munitionnaire",
+   "camp": "fideles",
+   "faction": "Mercenaires",
+   "nom": "Moine munitionnaire",
+   "role": "Chair à canon",
+   "menace": 9,
+   "blessures": 7,
+   "protection": 0,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Aucune arme",
+     "degats": "—",
+     "portee": "—",
+     "particularites": "Il ne combat pas"
+    }
+   ],
+   "description": "Moine mendéliste qui bénit les balles et les distribue sous le feu.",
+   "tactique": "Sacrement des munitions : une action, les tirs d'un allié à 3 m deviennent Sacrés jusqu'à la fin du combat.",
+   "source": "Mercenaries · Mendelist Ammo Monk",
+   "image": ""
+  },
+  {
+   "id": "s-ur-de-saint-come",
+   "camp": "fideles",
+   "faction": "Mercenaires",
+   "nom": "Sœur de Saint-Côme",
+   "role": "Soldat aguerri",
+   "menace": 11,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [
+    "Fanatique"
+   ],
+   "armes": [
+    {
+     "nom": "Miséricorde",
+     "degats": "d4",
+     "portee": "Corps à corps",
+     "particularites": "Contre un ennemi à terre : Brutal, dégâts doublés"
+    }
+   ],
+   "description": "Religieuse du corps médical de Saint-Côme, qui soigne sous les obus et achève sans trembler.",
+   "tactique": "Une action : un allié au contact récupère 2d6 Blessures. Elle porte un masque à gaz.",
+   "source": "Mercenaries · Sister of Saint Cosmas",
+   "image": ""
+  },
+  {
+   "id": "biologiste-de-combat",
+   "camp": "fideles",
+   "faction": "Mercenaires",
+   "nom": "Biologiste de combat",
+   "role": "Soldat aguerri",
+   "menace": 12,
+   "blessures": 10,
+   "protection": 1,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Vivisecteur",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    },
+    {
+     "nom": "Grenade à gaz ×2",
+     "degats": "d6",
+     "portee": "20 m, rayon 3 m",
+     "particularites": "Zone ; test d'usure de Nerfs"
+    }
+   ],
+   "description": "Savant de l'Office pontifical de guerre biologique, qui dissèque les démons pour mieux les tuer.",
+   "tactique": "Cherche à capturer les créatures impies plutôt qu'à les tuer. Un PNJ précieux à protéger.",
+   "source": "Mercenaries · Combat Biologist",
+   "image": ""
+  },
+  {
+   "id": "bruleur-de-sorcieres",
+   "camp": "fideles",
+   "faction": "Mercenaires",
+   "nom": "Brûleur de sorcières",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 15,
+   "protection": 3,
+   "deplacement": 6,
+   "traits": [
+    "Lourd",
+    "Sacré"
+   ],
+   "armes": [
+    {
+     "nom": "Marteau de justice",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Sacrée ; Brutal"
+    }
+   ],
+   "description": "Juge itinérant de l'Église, qui ne court jamais et ne recule jamais.",
+   "tactique": "Dignité : il ne court pas, mais rien ne peut le déplacer contre son gré.",
+   "source": "Mercenaries · Witchburner",
+   "image": ""
+  },
+  {
+   "id": "chasseur-de-chars-communiant",
+   "camp": "fideles",
+   "faction": "Mercenaires",
+   "nom": "Chasseur de chars communiant",
+   "role": "Élite",
+   "menace": 13,
+   "blessures": 15,
+   "protection": 2,
+   "deplacement": 9,
+   "traits": [
+    "Insensible"
+   ],
+   "armes": [
+    {
+     "nom": "Fusil antimatériel",
+     "degats": "d12",
+     "portee": "100 / 300 m",
+     "particularites": "Lourde ; Brutal"
+    },
+    {
+     "nom": "Poings de fer",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Brutal"
+    }
+   ],
+   "description": "Communiant à la chair durcie comme le fer, armé d'un fusil fait pour percer les monstres.",
+   "tactique": "Vise les Monstres et les armures lourdes. Il récupère 1 Blessure à chacun de ses tours.",
+   "source": "Mercenaries · Communicant Anti-Tank Hunter",
+   "image": ""
+  },
+  {
+   "id": "observateur",
+   "camp": "fideles",
+   "faction": "Mercenaires",
+   "nom": "Observateur",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 13,
+   "protection": 2,
+   "deplacement": 15,
+   "traits": [
+    "Rapide",
+    "Sacré"
+   ],
+   "armes": [
+    {
+     "nom": "Lance du Synode",
+     "degats": "d8",
+     "portee": "allonge 3 m",
+     "particularites": "Allonge ; Brutal"
+    }
+   ],
+   "description": "Moine-prophète cloîtré, envoyé au front quand Dieu lui-même doit regarder.",
+   "tactique": "Œil de Dieu : il peut relancer un jet raté, mais si le dé relancé fait 1, il s'effondre.",
+   "source": "Mercenaries · Observer",
+   "image": ""
+  },
+  {
+   "id": "gardien-des-ecritures",
+   "camp": "fideles",
+   "faction": "Mercenaires",
+   "nom": "Gardien des Écritures",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 14,
+   "protection": 3,
+   "deplacement": 9,
+   "traits": [
+    "Lourd"
+   ],
+   "armes": [
+    {
+     "nom": "Deux épées",
+     "degats": "d8",
+     "portee": "Corps à corps",
+     "particularites": "Deux attaques par tour"
+    },
+    {
+     "nom": "Écriture vengeresse",
+     "degats": "d8",
+     "portee": "20 m",
+     "particularites": "Ignore la Protection"
+    }
+   ],
+   "description": "Gardien d'un texte sacré, il sert le camp qui l'engage : Fidèles comme Damnés.",
+   "tactique": "Utilisable dans les deux camps : Sacré au service des Fidèles, Impie au service des Damnés.",
+   "source": "Mercenaries · Scripture Guardian",
+   "image": ""
+  },
+  {
+   "id": "faris-mamelouk",
+   "camp": "fideles",
+   "faction": "Mercenaires",
+   "nom": "Faris mamelouk",
+   "role": "Élite",
+   "menace": 14,
+   "blessures": 14,
+   "protection": 3,
+   "deplacement": 9,
+   "traits": [],
+   "armes": [
+    {
+     "nom": "Jezail alchimique",
+     "degats": "d10",
+     "portee": "100 / 300 m",
+     "particularites": "Enflammé (d4 par tour)"
+    },
+    {
+     "nom": "Grande épée",
+     "degats": "d10",
+     "portee": "Corps à corps",
+     "particularites": "Deux mains"
+    }
+   ],
+   "description": "Héritier des cavaliers mamelouks, il vend son sabre sur le front oriental.",
+   "tactique": "Tire de loin puis charge. Se bat à deux armes sans pénalité.",
+   "source": "Mercenaries · Mamluk Faris",
+   "image": ""
+  }
+ ]
+}
